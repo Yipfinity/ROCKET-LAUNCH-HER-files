@@ -1,0 +1,298 @@
+[gd_scene format=3 uid="uid://dbhqjus7k2in0"]
+
+[ext_resource type="Script" uid="uid://dl5wpdsbgr3k4" path="res://scripts/world_environment.gd" id="1_2klcf"]
+[ext_resource type="Script" uid="uid://byx8f12j5u30o" path="res://scripts/menu.gd" id="1_wslke"]
+[ext_resource type="PackedScene" uid="uid://bhlkpuveue3oi" path="res://scenes/player.tscn" id="2_paxxb"]
+[ext_resource type="Script" uid="uid://d20gldsjpp4f1" path="res://scripts/enemy_spawner.gd" id="4_nakos"]
+[ext_resource type="PackedScene" uid="uid://dp0crcb6g710x" path="res://scenes/ocean.tscn" id="5_2klcf"]
+[ext_resource type="Script" uid="uid://bkt74ppnvsx53" path="res://scripts/points.gd" id="5_2lpho"]
+[ext_resource type="Script" uid="uid://cgdqhfleu6qmc" path="res://scripts/island_spawner.gd" id="5_jh32y"]
+[ext_resource type="FontFile" uid="uid://ohl6du26a3dw" path="res://Abaddon Light.ttf" id="6_jh32y"]
+[ext_resource type="Script" uid="uid://biosjm2q1y0ms" path="res://scripts/textbox.gd" id="6_nakos"]
+[ext_resource type="Script" uid="uid://cohicdeihrxfk" path="res://scripts/rect_box.gd" id="8_be0no"]
+[ext_resource type="Texture2D" uid="uid://dh2sll01r87nb" path="res://sprites/letters/rank_letter1.png" id="9_mlgqr"]
+[ext_resource type="AudioStream" uid="uid://b2fo7g1kj1jc1" path="res://audio/tung.wav" id="10_mlgqr"]
+[ext_resource type="AudioStream" uid="uid://je876khx5t5l" path="res://audio/ranks/rank_awful.wav" id="12_mo32q"]
+[ext_resource type="AudioStream" uid="uid://y2dsfhy6cat4" path="res://audio/ranks/rank_bad.wav" id="13_6k6j1"]
+[ext_resource type="PackedScene" uid="uid://bmf2kn7fjf0b0" path="res://scenes/paused.tscn" id="13_gw3fx"]
+[ext_resource type="AudioStream" uid="uid://ctgcs3n0sbiqv" path="res://audio/ranks/rank_cool.wav" id="14_m335s"]
+[ext_resource type="AudioStream" uid="uid://bchbjdlsuyrik" path="res://audio/ranks/rank_darn_cool.wav" id="15_sq6bu"]
+[ext_resource type="AudioStream" uid="uid://bu0wryastvsyl" path="res://audio/ranks/rank_fantastic.wav" id="16_4b7dj"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_paxxb"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_gw3fx"]
+sky_material = SubResource("ProceduralSkyMaterial_paxxb")
+radiance_size = 0
+
+[sub_resource type="Environment" id="Environment_0cso3"]
+background_energy_multiplier = 4.85
+sky = SubResource("Sky_gw3fx")
+ambient_light_energy = 13.89
+reflected_light_source = 1
+tonemap_mode = 4
+tonemap_agx_white = 2.0
+tonemap_agx_contrast = 2.0
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0, 0, 0, 1)
+fog_density = 1.0
+fog_depth_curve = 0.5
+fog_depth_begin = 0.0
+fog_depth_end = 1500.0
+volumetric_fog_albedo = Color(0, 1, 1, 1)
+adjustment_enabled = true
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_31n72"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3iiop"]
+
+[node name="Map" type="Node3D" unique_id=2128082917]
+process_mode = 3
+script = ExtResource("1_wslke")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1275531413]
+process_mode = 1
+environment = SubResource("Environment_0cso3")
+script = ExtResource("1_2klcf")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=56969979]
+process_mode = 1
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -87.43234, 2.4826295, 0)
+light_color = Color(0.5132329, 0.5132329, 0.5132329, 1)
+shadow_enabled = true
+shadow_bias = 1.0
+shadow_blur = 0.01
+sky_mode = 1
+
+[node name="Player" parent="." unique_id=287552725 instance=ExtResource("2_paxxb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -132.38322, 7.4160147, -4.514626)
+
+[node name="Island_spawner" type="Node3D" parent="." unique_id=782717783]
+process_mode = 1
+script = ExtResource("5_jh32y")
+
+[node name="Enemy_spawner" type="Node3D" parent="." unique_id=1132054574]
+process_mode = 1
+script = ExtResource("4_nakos")
+
+[node name="Area3D" type="Area3D" parent="Enemy_spawner" unique_id=162829222]
+transform = Transform3D(0.25, 0, 0, 0, 64, 0, 0, 0, 0.25, 0, 32, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Enemy_spawner/Area3D" unique_id=111869496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5332241, 0)
+shape = SubResource("CylinderShape3D_31n72")
+
+[node name="Walls" type="Node3D" parent="." unique_id=2092179606]
+process_mode = 1
+
+[node name="Wall1" type="StaticBody3D" parent="Walls" unique_id=2002859070]
+transform = Transform3D(300, 0, 0, 0, 300, 0, 0, 0, 300, 2400, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Walls/Wall1" unique_id=584430585]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 0, 0)
+shape = SubResource("BoxShape3D_3iiop")
+
+[node name="Wall2" type="StaticBody3D" parent="Walls" unique_id=518362790]
+transform = Transform3D(300, 0, 0, 0, 300, 0, 0, 0, 300, -2400, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Walls/Wall2" unique_id=838376814]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 0, 0)
+shape = SubResource("BoxShape3D_3iiop")
+
+[node name="Wall3" type="StaticBody3D" parent="Walls" unique_id=497004852]
+transform = Transform3D(300, 0, 0, 0, 300, 0, 0, 0, 300, 0, 0, 2400)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Walls/Wall3" unique_id=614758555]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 0, 0)
+shape = SubResource("BoxShape3D_3iiop")
+
+[node name="Wall4" type="StaticBody3D" parent="Walls" unique_id=1194155538]
+transform = Transform3D(300, 0, 0, 0, 300, 0, 0, 0, 300, 0, 0, -2400)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Walls/Wall4" unique_id=892582261]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 0, 0)
+shape = SubResource("BoxShape3D_3iiop")
+
+[node name="Wall5" type="StaticBody3D" parent="Walls" unique_id=1243173907]
+transform = Transform3D(300, 0, 0, 0, 300, 0, 0, 0, 300, 0, 2400, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Walls/Wall5" unique_id=917339480]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 0, 0)
+shape = SubResource("BoxShape3D_3iiop")
+
+[node name="Wall6" type="StaticBody3D" parent="Walls" unique_id=1693992814]
+transform = Transform3D(300, 0, 0, 0, 300, 0, 0, 0, 300, 0, -2400, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Walls/Wall6" unique_id=1636048258]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 0, 0)
+shape = SubResource("BoxShape3D_3iiop")
+
+[node name="Points" type="Control" parent="." unique_id=420224864]
+process_mode = 1
+layout_mode = 3
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+script = ExtResource("5_2lpho")
+
+[node name="Label" type="Label" parent="Points" unique_id=1851298895]
+process_mode = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -188.0
+offset_top = 138.0
+offset_right = -8.0
+offset_bottom = 222.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_jh32y")
+theme_override_font_sizes/font_size = 25
+horizontal_alignment = 2
+script = ExtResource("6_nakos")
+
+[node name="StylemeterBG" type="ColorRect" parent="Points" unique_id=2136829331]
+process_mode = 1
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -200.0
+offset_top = 80.0
+offset_right = -20.0
+offset_bottom = 120.0
+grow_horizontal = 0
+color = Color(0, 0, 0, 1)
+script = ExtResource("8_be0no")
+
+[node name="StylemeterBG2" type="ColorRect" parent="Points/StylemeterBG" unique_id=1995088971]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -176.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = 36.0
+grow_horizontal = 0
+color = Color(0.19506672, 0.19506672, 0.19506669, 1)
+
+[node name="Stylemeter" type="ColorRect" parent="Points/StylemeterBG" unique_id=1090704238]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.022000002
+anchor_top = 0.5
+anchor_right = 0.022000002
+anchor_bottom = 0.5
+offset_left = 0.039999723
+offset_top = -16.0
+offset_right = 172.04
+offset_bottom = 16.0
+grow_horizontal = 0
+color = Color(0, 0, 1, 1)
+
+[node name="Letter" type="TextureRect" parent="Points/StylemeterBG" unique_id=996882608]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -89.0
+offset_top = -61.0
+offset_right = -49.0
+offset_bottom = -21.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("9_mlgqr")
+
+[node name="Rankname" type="Label" parent="Points/StylemeterBG" unique_id=1053782719]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -49.0
+offset_top = -47.0
+offset_right = 131.0
+offset_bottom = 37.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_jh32y")
+theme_override_font_sizes/font_size = 32
+text = "HITTY GAME!!!"
+
+[node name="Mult" type="Label" parent="Points/StylemeterBG" unique_id=1741294702]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -52.0
+offset_top = -60.0
+offset_right = 128.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_jh32y")
+theme_override_font_sizes/font_size = 16
+text = "x1.0"
+
+[node name="PTS" type="Label" parent="Points/StylemeterBG" unique_id=1273474013]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -86.0
+offset_top = -84.0
+offset_right = 94.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_jh32y")
+theme_override_font_sizes/font_size = 20
+text = "293 PTS"
+
+[node name="tung" type="AudioStreamPlayer" parent="Points" unique_id=1223974669]
+process_mode = 1
+stream = ExtResource("10_mlgqr")
+volume_db = 2.0
+pitch_scale = 3.0
+
+[node name="Rank_awful" type="AudioStreamPlayer" parent="Points" unique_id=504506448]
+stream = ExtResource("12_mo32q")
+
+[node name="Rank_bad" type="AudioStreamPlayer" parent="Points" unique_id=69924461]
+stream = ExtResource("13_6k6j1")
+
+[node name="Rank_cool" type="AudioStreamPlayer" parent="Points" unique_id=1350235353]
+stream = ExtResource("14_m335s")
+
+[node name="Rank_darn_cool" type="AudioStreamPlayer" parent="Points" unique_id=1396575938]
+stream = ExtResource("15_sq6bu")
+
+[node name="Rank_fantastic" type="AudioStreamPlayer" parent="Points" unique_id=1913114457]
+stream = ExtResource("16_4b7dj")
+
+[node name="Ocean" parent="." unique_id=1489228586 instance=ExtResource("5_2klcf")]
+process_mode = 1
+
+[node name="Paused" parent="." unique_id=2019071909 instance=ExtResource("13_gw3fx")]
+
+[connection signal="body_entered" from="Enemy_spawner/Area3D" to="Enemy_spawner" method="_on_area_3d_body_entered"]

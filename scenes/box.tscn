@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bwjugkpvjlj1k"]
+
+[ext_resource type="Material" uid="uid://dmq1qy1q68ak0" path="res://materials/floor.tres" id="1_3inec"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_31n72"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3k4dg"]
+
+[node name="Box" type="StaticBody3D" unique_id=1412757934]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=333358061]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+material_override = ExtResource("1_3inec")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_31n72")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1877905267]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+shape = SubResource("BoxShape3D_3k4dg")

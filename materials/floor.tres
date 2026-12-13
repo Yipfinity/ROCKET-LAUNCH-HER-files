@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dmq1qy1q68ak0"]
+
+[ext_resource type="Texture2D" uid="uid://w7pa5woeuthx" path="res://sprites/brick_place.png" id="1_vedg2"]
+
+[resource]
+shading_mode = 2
+diffuse_mode = 3
+albedo_texture = ExtResource("1_vedg2")
+uv1_scale = Vector3(4, 4, 4)
+texture_filter = 0

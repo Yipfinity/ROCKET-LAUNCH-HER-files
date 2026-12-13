@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://f4na81y0ic0b"]
+
+[ext_resource type="Script" uid="uid://hsmk7lu38bye" path="res://audio/audio_controller.gd" id="1_e6jji"]
+[ext_resource type="AudioStream" uid="uid://csh65glrfpdhr" path="res://audio/music/song intesnees.wav" id="2_xujww"]
+[ext_resource type="AudioStream" uid="uid://cr3u4g2qmguju" path="res://audio/music/freesound_community-water-ocean-waves-01-58360.mp3" id="3_aufy8"]
+[ext_resource type="AudioStream" uid="uid://bea0cotlymrbm" path="res://audio/music/song cal.wav" id="3_vys8g"]
+[ext_resource type="AudioStream" uid="uid://djdnxcbhutyir" path="res://audio/music/audiopapkin-rain-and-little-storm-298087.mp3" id="4_blxgy"]
+[ext_resource type="AudioStream" uid="uid://d33d3wjjom3q" path="res://audio/music/underwater.mp3" id="5_blxgy"]
+
+[node name="AudioController" type="Node3D" unique_id=329622450]
+script = ExtResource("1_e6jji")
+
+[node name="Music_INTENSE" type="AudioStreamPlayer" parent="." unique_id=1566223090]
+stream = ExtResource("2_xujww")
+
+[node name="Music_CALM" type="AudioStreamPlayer" parent="." unique_id=175247077]
+stream = ExtResource("3_vys8g")
+
+[node name="Ocean" type="AudioStreamPlayer" parent="." unique_id=1716168899]
+stream = ExtResource("3_aufy8")
+
+[node name="Rain" type="AudioStreamPlayer" parent="." unique_id=1795842917]
+stream = ExtResource("4_blxgy")
+volume_db = -16.0
+
+[node name="Underwater" type="AudioStreamPlayer" parent="." unique_id=78459818]
+stream = ExtResource("5_blxgy")

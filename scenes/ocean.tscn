@@ -1,0 +1,4576 @@
+[gd_scene format=3 uid="uid://dp0crcb6g710x"]
+
+[ext_resource type="Script" uid="uid://bchybf4gwp17b" path="res://scripts/ocean.gd" id="1_fiuhb"]
+[ext_resource type="Material" uid="uid://rkaj2ntbp3jw" path="res://materials/water.tres" id="2_mn261"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_31n72"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_3k4dg"]
+
+[node name="Ocean" type="StaticBody3D" unique_id=1489228586]
+transform = Transform3D(64, 0, 0, 0, 64, 0, 0, 0, 64, -590.63416, 1.28, -260.3288)
+collision_layer = 64
+collision_mask = 0
+script = ExtResource("1_fiuhb")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1010166095]
+collision_layer = 64
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=708902203]
+transform = Transform3D(64, 0, 0, 0, 64, 0, 0, 0, 64, 8.357742, -32.1, 2.9814758)
+shape = SubResource("BoxShape3D_31n72")
+debug_color = Color(0, 0.36325705, 0.73973095, 0.41960785)
+
+[node name="MegaChunk1" type="Node3D" parent="." unique_id=1344707342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -18)
+
+[node name="Chunk1" type="Node3D" parent="MegaChunk1" unique_id=1599212958]
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk1/Chunk1" unique_id=1471921800]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk1/Chunk1" unique_id=1262638700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk1/Chunk1" unique_id=1570750679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk1/Chunk1" unique_id=732378712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk1/Chunk1" unique_id=451370735]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk1/Chunk1" unique_id=804067343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk1/Chunk1" unique_id=1010290034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk1/Chunk1" unique_id=1162616491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk1/Chunk1" unique_id=1230036332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk2" type="Node3D" parent="MegaChunk1" unique_id=152207711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk1/Chunk2" unique_id=358125444]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk1/Chunk2" unique_id=1350085224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk1/Chunk2" unique_id=675764364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk1/Chunk2" unique_id=26402390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk1/Chunk2" unique_id=2084528081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk1/Chunk2" unique_id=246531701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk1/Chunk2" unique_id=962825448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk1/Chunk2" unique_id=1958434852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk1/Chunk2" unique_id=1233165339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk3" type="Node3D" parent="MegaChunk1" unique_id=666107845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk1/Chunk3" unique_id=1055978977]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk1/Chunk3" unique_id=1316754895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk1/Chunk3" unique_id=1041379420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk1/Chunk3" unique_id=1956883238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk1/Chunk3" unique_id=382573049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk1/Chunk3" unique_id=647545096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk1/Chunk3" unique_id=1508660219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk1/Chunk3" unique_id=765903492]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk1/Chunk3" unique_id=1112216256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk4" type="Node3D" parent="MegaChunk1" unique_id=1788474382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk1/Chunk4" unique_id=850761037]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk1/Chunk4" unique_id=1302282287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk1/Chunk4" unique_id=1135294267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk1/Chunk4" unique_id=14193646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk1/Chunk4" unique_id=125033300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk1/Chunk4" unique_id=1295489556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk1/Chunk4" unique_id=1821509009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk1/Chunk4" unique_id=1672558785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk1/Chunk4" unique_id=1717575130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk5" type="Node3D" parent="MegaChunk1" unique_id=23553579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk1/Chunk5" unique_id=1125190830]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk1/Chunk5" unique_id=443459374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk1/Chunk5" unique_id=900198014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk1/Chunk5" unique_id=1215469901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk1/Chunk5" unique_id=1178485370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk1/Chunk5" unique_id=1492769855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk1/Chunk5" unique_id=1575326981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk1/Chunk5" unique_id=86004003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk1/Chunk5" unique_id=836393786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk6" type="Node3D" parent="MegaChunk1" unique_id=520514210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk1/Chunk6" unique_id=630716851]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk1/Chunk6" unique_id=1179978576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk1/Chunk6" unique_id=1208571018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk1/Chunk6" unique_id=160422356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk1/Chunk6" unique_id=262994966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk1/Chunk6" unique_id=1427482302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk1/Chunk6" unique_id=1303486581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk1/Chunk6" unique_id=59326427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk1/Chunk6" unique_id=2043596358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk7" type="Node3D" parent="MegaChunk1" unique_id=832264423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk1/Chunk7" unique_id=840625185]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk1/Chunk7" unique_id=613739750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk1/Chunk7" unique_id=1878492811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk1/Chunk7" unique_id=618638691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk1/Chunk7" unique_id=889345000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk1/Chunk7" unique_id=742323783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk1/Chunk7" unique_id=1204018169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk1/Chunk7" unique_id=154011344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk1/Chunk7" unique_id=722269679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk8" type="Node3D" parent="MegaChunk1" unique_id=347220721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk1/Chunk8" unique_id=771051102]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk1/Chunk8" unique_id=1723874648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk1/Chunk8" unique_id=2078040664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk1/Chunk8" unique_id=272944451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk1/Chunk8" unique_id=217443283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk1/Chunk8" unique_id=29466449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk1/Chunk8" unique_id=842629044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk1/Chunk8" unique_id=741442518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk1/Chunk8" unique_id=2004761058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk9" type="Node3D" parent="MegaChunk1" unique_id=1840084207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk1/Chunk9" unique_id=1487166297]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk1/Chunk9" unique_id=1938157362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk1/Chunk9" unique_id=477335224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk1/Chunk9" unique_id=1750158683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk1/Chunk9" unique_id=2075287779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk1/Chunk9" unique_id=892825466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk1/Chunk9" unique_id=355177826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk1/Chunk9" unique_id=1800041852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk1/Chunk9" unique_id=1466626617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="MegaChunk2" type="Node3D" parent="." unique_id=1362710716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 0)
+
+[node name="Chunk1" type="Node3D" parent="MegaChunk2" unique_id=1154012959]
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk2/Chunk1" unique_id=2018075726]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk2/Chunk1" unique_id=1155416378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk2/Chunk1" unique_id=363156759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk2/Chunk1" unique_id=1844944885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk2/Chunk1" unique_id=868668167]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk2/Chunk1" unique_id=1137518436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk2/Chunk1" unique_id=1777303454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk2/Chunk1" unique_id=750804726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk2/Chunk1" unique_id=1109876708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk2" type="Node3D" parent="MegaChunk2" unique_id=2033279818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk2/Chunk2" unique_id=1470163465]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk2/Chunk2" unique_id=1258415779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk2/Chunk2" unique_id=1214723246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk2/Chunk2" unique_id=1810645512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk2/Chunk2" unique_id=638620736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk2/Chunk2" unique_id=1845549140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk2/Chunk2" unique_id=486621489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk2/Chunk2" unique_id=421347345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk2/Chunk2" unique_id=1012888725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk3" type="Node3D" parent="MegaChunk2" unique_id=295067054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk2/Chunk3" unique_id=987948377]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk2/Chunk3" unique_id=1817506409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk2/Chunk3" unique_id=296541969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk2/Chunk3" unique_id=1801269969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk2/Chunk3" unique_id=1482996914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk2/Chunk3" unique_id=1802400811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk2/Chunk3" unique_id=1769667459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk2/Chunk3" unique_id=69205660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk2/Chunk3" unique_id=263471493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk4" type="Node3D" parent="MegaChunk2" unique_id=2065971964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk2/Chunk4" unique_id=700314085]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk2/Chunk4" unique_id=1137311671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk2/Chunk4" unique_id=1495119476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk2/Chunk4" unique_id=1818469374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk2/Chunk4" unique_id=1904080973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk2/Chunk4" unique_id=464035182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk2/Chunk4" unique_id=1389595302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk2/Chunk4" unique_id=366733049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk2/Chunk4" unique_id=567856446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk5" type="Node3D" parent="MegaChunk2" unique_id=1587699495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk2/Chunk5" unique_id=88561725]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk2/Chunk5" unique_id=1833372906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk2/Chunk5" unique_id=380153438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk2/Chunk5" unique_id=1668126599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk2/Chunk5" unique_id=2117071275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk2/Chunk5" unique_id=873673040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk2/Chunk5" unique_id=114149428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk2/Chunk5" unique_id=532263890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk2/Chunk5" unique_id=169983670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk6" type="Node3D" parent="MegaChunk2" unique_id=1528712547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk2/Chunk6" unique_id=478496736]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk2/Chunk6" unique_id=596137988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk2/Chunk6" unique_id=720035717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk2/Chunk6" unique_id=550506707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk2/Chunk6" unique_id=1792484504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk2/Chunk6" unique_id=1631804577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk2/Chunk6" unique_id=199193691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk2/Chunk6" unique_id=1747061372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk2/Chunk6" unique_id=42326051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk7" type="Node3D" parent="MegaChunk2" unique_id=1651322305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk2/Chunk7" unique_id=725587845]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk2/Chunk7" unique_id=1037624953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk2/Chunk7" unique_id=466684778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk2/Chunk7" unique_id=320264609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk2/Chunk7" unique_id=439564893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk2/Chunk7" unique_id=742069185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk2/Chunk7" unique_id=42826164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk2/Chunk7" unique_id=1820250718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk2/Chunk7" unique_id=1570607349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk8" type="Node3D" parent="MegaChunk2" unique_id=2008345545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk2/Chunk8" unique_id=1584829162]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk2/Chunk8" unique_id=1514948632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk2/Chunk8" unique_id=939448589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk2/Chunk8" unique_id=1467395584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk2/Chunk8" unique_id=1433179029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk2/Chunk8" unique_id=145889538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk2/Chunk8" unique_id=998525741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk2/Chunk8" unique_id=776205952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk2/Chunk8" unique_id=1615748481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk9" type="Node3D" parent="MegaChunk2" unique_id=2099365729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk2/Chunk9" unique_id=337812356]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk2/Chunk9" unique_id=877186686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk2/Chunk9" unique_id=382714308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk2/Chunk9" unique_id=1655460605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk2/Chunk9" unique_id=795070387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk2/Chunk9" unique_id=1924050789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk2/Chunk9" unique_id=2120784817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk2/Chunk9" unique_id=815748495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk2/Chunk9" unique_id=1906586737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="MegaChunk3" type="Node3D" parent="." unique_id=2119965880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 18)
+
+[node name="Chunk1" type="Node3D" parent="MegaChunk3" unique_id=2056917915]
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk3/Chunk1" unique_id=2124206900]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk3/Chunk1" unique_id=1854164775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk3/Chunk1" unique_id=943794364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk3/Chunk1" unique_id=86404904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk3/Chunk1" unique_id=1969522119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk3/Chunk1" unique_id=998428484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk3/Chunk1" unique_id=673162511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk3/Chunk1" unique_id=149920761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk3/Chunk1" unique_id=1923453337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk2" type="Node3D" parent="MegaChunk3" unique_id=1742950079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk3/Chunk2" unique_id=864782583]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk3/Chunk2" unique_id=1068015409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk3/Chunk2" unique_id=1138985177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk3/Chunk2" unique_id=1731394713]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk3/Chunk2" unique_id=646755432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk3/Chunk2" unique_id=1349529658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk3/Chunk2" unique_id=1967087041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk3/Chunk2" unique_id=245442443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk3/Chunk2" unique_id=1288182019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk3" type="Node3D" parent="MegaChunk3" unique_id=345623025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk3/Chunk3" unique_id=1960488691]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk3/Chunk3" unique_id=269914411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk3/Chunk3" unique_id=87261811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk3/Chunk3" unique_id=1002191255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk3/Chunk3" unique_id=862188150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk3/Chunk3" unique_id=67299611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk3/Chunk3" unique_id=1810294713]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk3/Chunk3" unique_id=1330436728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk3/Chunk3" unique_id=829947522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk4" type="Node3D" parent="MegaChunk3" unique_id=2100220294]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk3/Chunk4" unique_id=1151326376]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk3/Chunk4" unique_id=2017859107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk3/Chunk4" unique_id=2027517634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk3/Chunk4" unique_id=390818287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk3/Chunk4" unique_id=875294269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk3/Chunk4" unique_id=1186814669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk3/Chunk4" unique_id=1295146265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk3/Chunk4" unique_id=2095801276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk3/Chunk4" unique_id=587110379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk5" type="Node3D" parent="MegaChunk3" unique_id=164212063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk3/Chunk5" unique_id=893960995]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk3/Chunk5" unique_id=643086666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk3/Chunk5" unique_id=1263985799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk3/Chunk5" unique_id=1395300668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk3/Chunk5" unique_id=541968601]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk3/Chunk5" unique_id=682414841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk3/Chunk5" unique_id=944565685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk3/Chunk5" unique_id=672523469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk3/Chunk5" unique_id=208846965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk6" type="Node3D" parent="MegaChunk3" unique_id=829867603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk3/Chunk6" unique_id=2144423945]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk3/Chunk6" unique_id=1045541778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk3/Chunk6" unique_id=558374518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk3/Chunk6" unique_id=278125269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk3/Chunk6" unique_id=1606746602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk3/Chunk6" unique_id=114937252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk3/Chunk6" unique_id=952043725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk3/Chunk6" unique_id=1123147646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk3/Chunk6" unique_id=1703531299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk7" type="Node3D" parent="MegaChunk3" unique_id=1826436829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk3/Chunk7" unique_id=1019529435]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk3/Chunk7" unique_id=1237558789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk3/Chunk7" unique_id=1317516053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk3/Chunk7" unique_id=641205465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk3/Chunk7" unique_id=492061055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk3/Chunk7" unique_id=1929932948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk3/Chunk7" unique_id=1611179566]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk3/Chunk7" unique_id=1942246266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk3/Chunk7" unique_id=675621537]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk8" type="Node3D" parent="MegaChunk3" unique_id=1675858913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk3/Chunk8" unique_id=958130575]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk3/Chunk8" unique_id=1325326020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk3/Chunk8" unique_id=896971550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk3/Chunk8" unique_id=632227397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk3/Chunk8" unique_id=2050810053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk3/Chunk8" unique_id=690198511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk3/Chunk8" unique_id=609159770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk3/Chunk8" unique_id=945227142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk3/Chunk8" unique_id=182941909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk9" type="Node3D" parent="MegaChunk3" unique_id=1503855038]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk3/Chunk9" unique_id=1002306098]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk3/Chunk9" unique_id=645218611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk3/Chunk9" unique_id=1580071087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk3/Chunk9" unique_id=1566498815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk3/Chunk9" unique_id=45517259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk3/Chunk9" unique_id=982904980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk3/Chunk9" unique_id=490618491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk3/Chunk9" unique_id=2124808099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk3/Chunk9" unique_id=1006967396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="MegaChunk4" type="Node3D" parent="." unique_id=59567312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -18)
+
+[node name="Chunk1" type="Node3D" parent="MegaChunk4" unique_id=2118252019]
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk4/Chunk1" unique_id=778690810]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk4/Chunk1" unique_id=90008116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk4/Chunk1" unique_id=297927138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk4/Chunk1" unique_id=1396697518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk4/Chunk1" unique_id=509288791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk4/Chunk1" unique_id=10938234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk4/Chunk1" unique_id=1363718002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk4/Chunk1" unique_id=2134965243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk4/Chunk1" unique_id=155793964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk2" type="Node3D" parent="MegaChunk4" unique_id=1164198369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk4/Chunk2" unique_id=1776332355]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk4/Chunk2" unique_id=591297888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk4/Chunk2" unique_id=416562107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk4/Chunk2" unique_id=1855705216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk4/Chunk2" unique_id=1900087423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk4/Chunk2" unique_id=1879843166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk4/Chunk2" unique_id=133923109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk4/Chunk2" unique_id=672516015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk4/Chunk2" unique_id=44154516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk3" type="Node3D" parent="MegaChunk4" unique_id=1611610604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk4/Chunk3" unique_id=548453442]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk4/Chunk3" unique_id=1470964326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk4/Chunk3" unique_id=1641468862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk4/Chunk3" unique_id=1023773803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk4/Chunk3" unique_id=1848814224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk4/Chunk3" unique_id=614048275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk4/Chunk3" unique_id=62662922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk4/Chunk3" unique_id=693914239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk4/Chunk3" unique_id=1171919368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk4" type="Node3D" parent="MegaChunk4" unique_id=759836130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk4/Chunk4" unique_id=1118957279]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk4/Chunk4" unique_id=1402828115]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk4/Chunk4" unique_id=163522372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk4/Chunk4" unique_id=1612107306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk4/Chunk4" unique_id=1142900434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk4/Chunk4" unique_id=513087409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk4/Chunk4" unique_id=1998425938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk4/Chunk4" unique_id=263527858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk4/Chunk4" unique_id=235524552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk5" type="Node3D" parent="MegaChunk4" unique_id=2094096610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk4/Chunk5" unique_id=907157910]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk4/Chunk5" unique_id=1979873772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk4/Chunk5" unique_id=2098157527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk4/Chunk5" unique_id=37382340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk4/Chunk5" unique_id=1374918048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk4/Chunk5" unique_id=2125904528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk4/Chunk5" unique_id=1401220245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk4/Chunk5" unique_id=676316057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk4/Chunk5" unique_id=1879840155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk6" type="Node3D" parent="MegaChunk4" unique_id=2047153337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk4/Chunk6" unique_id=600392290]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk4/Chunk6" unique_id=24187364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk4/Chunk6" unique_id=2096642052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk4/Chunk6" unique_id=953965109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk4/Chunk6" unique_id=559805890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk4/Chunk6" unique_id=1214679913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk4/Chunk6" unique_id=1972908617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk4/Chunk6" unique_id=1781537452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk4/Chunk6" unique_id=2130266433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk7" type="Node3D" parent="MegaChunk4" unique_id=916846757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk4/Chunk7" unique_id=2025619248]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk4/Chunk7" unique_id=1395342235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk4/Chunk7" unique_id=1027756642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk4/Chunk7" unique_id=1229965969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk4/Chunk7" unique_id=1590420550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk4/Chunk7" unique_id=2090744219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk4/Chunk7" unique_id=784981944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk4/Chunk7" unique_id=1846404258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk4/Chunk7" unique_id=291255877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk8" type="Node3D" parent="MegaChunk4" unique_id=702593436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk4/Chunk8" unique_id=1105733266]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk4/Chunk8" unique_id=1132115090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk4/Chunk8" unique_id=698686152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk4/Chunk8" unique_id=198399209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk4/Chunk8" unique_id=1316692938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk4/Chunk8" unique_id=1276701201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk4/Chunk8" unique_id=291662534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk4/Chunk8" unique_id=319152040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk4/Chunk8" unique_id=904942192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk9" type="Node3D" parent="MegaChunk4" unique_id=626267041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk4/Chunk9" unique_id=1168233762]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk4/Chunk9" unique_id=776704086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk4/Chunk9" unique_id=37375573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk4/Chunk9" unique_id=1239337842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk4/Chunk9" unique_id=731609091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk4/Chunk9" unique_id=537484718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk4/Chunk9" unique_id=1764843518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk4/Chunk9" unique_id=194893194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk4/Chunk9" unique_id=304384029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="MegaChunk5" type="Node3D" parent="." unique_id=1203847280]
+
+[node name="Chunk1" type="Node3D" parent="MegaChunk5" unique_id=1735515807]
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk5/Chunk1" unique_id=432775468]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk5/Chunk1" unique_id=713168350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk5/Chunk1" unique_id=1823666268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk5/Chunk1" unique_id=414031844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk5/Chunk1" unique_id=877828413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk5/Chunk1" unique_id=1823402174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk5/Chunk1" unique_id=86948218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk5/Chunk1" unique_id=2101763334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk5/Chunk1" unique_id=994617017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk2" type="Node3D" parent="MegaChunk5" unique_id=555656401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk5/Chunk2" unique_id=658995094]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk5/Chunk2" unique_id=1284807706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk5/Chunk2" unique_id=59729699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk5/Chunk2" unique_id=61932765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk5/Chunk2" unique_id=525035426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk5/Chunk2" unique_id=422877814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk5/Chunk2" unique_id=316122462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk5/Chunk2" unique_id=1303817917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk5/Chunk2" unique_id=972842351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk3" type="Node3D" parent="MegaChunk5" unique_id=1445885274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk5/Chunk3" unique_id=1391086102]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk5/Chunk3" unique_id=258124913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk5/Chunk3" unique_id=1157826947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk5/Chunk3" unique_id=1260023079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk5/Chunk3" unique_id=491908797]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk5/Chunk3" unique_id=886675842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk5/Chunk3" unique_id=1739713003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk5/Chunk3" unique_id=1239710231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk5/Chunk3" unique_id=1921474353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk4" type="Node3D" parent="MegaChunk5" unique_id=617333669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk5/Chunk4" unique_id=316779024]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk5/Chunk4" unique_id=500866753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk5/Chunk4" unique_id=1835554227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk5/Chunk4" unique_id=292479888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk5/Chunk4" unique_id=1563335027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk5/Chunk4" unique_id=770880068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk5/Chunk4" unique_id=1386425389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk5/Chunk4" unique_id=85652966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk5/Chunk4" unique_id=1549071910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk5" type="Node3D" parent="MegaChunk5" unique_id=5510639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk5/Chunk5" unique_id=453289390]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk5/Chunk5" unique_id=1121894513]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk5/Chunk5" unique_id=1499906104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk5/Chunk5" unique_id=1287289878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk5/Chunk5" unique_id=43591600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk5/Chunk5" unique_id=1732434355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk5/Chunk5" unique_id=429113222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk5/Chunk5" unique_id=753401632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk5/Chunk5" unique_id=617163893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk6" type="Node3D" parent="MegaChunk5" unique_id=1114853771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk5/Chunk6" unique_id=576453778]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk5/Chunk6" unique_id=800142963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk5/Chunk6" unique_id=236148922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk5/Chunk6" unique_id=933683669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk5/Chunk6" unique_id=446058329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk5/Chunk6" unique_id=1795138522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk5/Chunk6" unique_id=1064168506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk5/Chunk6" unique_id=582977133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk5/Chunk6" unique_id=971089009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk7" type="Node3D" parent="MegaChunk5" unique_id=107235860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk5/Chunk7" unique_id=1236483714]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk5/Chunk7" unique_id=251191794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk5/Chunk7" unique_id=1703051693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk5/Chunk7" unique_id=996512460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk5/Chunk7" unique_id=1902175756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk5/Chunk7" unique_id=315920391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk5/Chunk7" unique_id=1489080512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk5/Chunk7" unique_id=1776365183]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk5/Chunk7" unique_id=1547575316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk8" type="Node3D" parent="MegaChunk5" unique_id=54374523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk5/Chunk8" unique_id=163850934]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk5/Chunk8" unique_id=1514206980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk5/Chunk8" unique_id=1879615664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk5/Chunk8" unique_id=1160051957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk5/Chunk8" unique_id=155607561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk5/Chunk8" unique_id=1026875625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk5/Chunk8" unique_id=289786900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk5/Chunk8" unique_id=1281200630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk5/Chunk8" unique_id=2126490643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk9" type="Node3D" parent="MegaChunk5" unique_id=1217652526]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk5/Chunk9" unique_id=551241539]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk5/Chunk9" unique_id=263666577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk5/Chunk9" unique_id=1570304686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk5/Chunk9" unique_id=1206661380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk5/Chunk9" unique_id=1168384554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk5/Chunk9" unique_id=1406586563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk5/Chunk9" unique_id=281834800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk5/Chunk9" unique_id=435714394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk5/Chunk9" unique_id=981977576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="MegaChunk6" type="Node3D" parent="." unique_id=42964913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 18)
+
+[node name="Chunk1" type="Node3D" parent="MegaChunk6" unique_id=1055199736]
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk6/Chunk1" unique_id=1189652228]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk6/Chunk1" unique_id=1750538777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk6/Chunk1" unique_id=559180561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk6/Chunk1" unique_id=215705334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk6/Chunk1" unique_id=1180900862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk6/Chunk1" unique_id=973638323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk6/Chunk1" unique_id=880340895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk6/Chunk1" unique_id=258821167]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk6/Chunk1" unique_id=1951222844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk2" type="Node3D" parent="MegaChunk6" unique_id=1484388924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk6/Chunk2" unique_id=1134159785]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk6/Chunk2" unique_id=1434561588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk6/Chunk2" unique_id=591182386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk6/Chunk2" unique_id=681189266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk6/Chunk2" unique_id=1669522303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk6/Chunk2" unique_id=2027767397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk6/Chunk2" unique_id=1760192596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk6/Chunk2" unique_id=48962859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk6/Chunk2" unique_id=1114570209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk3" type="Node3D" parent="MegaChunk6" unique_id=1005249436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk6/Chunk3" unique_id=1616798993]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk6/Chunk3" unique_id=1035363689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk6/Chunk3" unique_id=630127885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk6/Chunk3" unique_id=1647262528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk6/Chunk3" unique_id=1589334480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk6/Chunk3" unique_id=1902198004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk6/Chunk3" unique_id=1482936318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk6/Chunk3" unique_id=1658001440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk6/Chunk3" unique_id=1944286626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk4" type="Node3D" parent="MegaChunk6" unique_id=48111342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk6/Chunk4" unique_id=1628116763]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk6/Chunk4" unique_id=2044970451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk6/Chunk4" unique_id=1828564915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk6/Chunk4" unique_id=801888544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk6/Chunk4" unique_id=1994179527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk6/Chunk4" unique_id=2144172819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk6/Chunk4" unique_id=1270692479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk6/Chunk4" unique_id=293801126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk6/Chunk4" unique_id=1838946387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk5" type="Node3D" parent="MegaChunk6" unique_id=1754250290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk6/Chunk5" unique_id=1016718325]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk6/Chunk5" unique_id=1530375058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk6/Chunk5" unique_id=1076741247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk6/Chunk5" unique_id=200175158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk6/Chunk5" unique_id=452460148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk6/Chunk5" unique_id=445450859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk6/Chunk5" unique_id=2134543056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk6/Chunk5" unique_id=1607779492]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk6/Chunk5" unique_id=1120938235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk6" type="Node3D" parent="MegaChunk6" unique_id=740439941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk6/Chunk6" unique_id=2108734446]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk6/Chunk6" unique_id=427112716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk6/Chunk6" unique_id=1621011013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk6/Chunk6" unique_id=209485732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk6/Chunk6" unique_id=694416599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk6/Chunk6" unique_id=1005228264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk6/Chunk6" unique_id=1281977562]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk6/Chunk6" unique_id=1179414520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk6/Chunk6" unique_id=258984469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk7" type="Node3D" parent="MegaChunk6" unique_id=1328149000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk6/Chunk7" unique_id=1895402521]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk6/Chunk7" unique_id=646983858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk6/Chunk7" unique_id=1417464019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk6/Chunk7" unique_id=1472090231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk6/Chunk7" unique_id=383519870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk6/Chunk7" unique_id=1393660567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk6/Chunk7" unique_id=1417767137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk6/Chunk7" unique_id=1880042885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk6/Chunk7" unique_id=1405305508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk8" type="Node3D" parent="MegaChunk6" unique_id=415319633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk6/Chunk8" unique_id=444894381]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk6/Chunk8" unique_id=322993646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk6/Chunk8" unique_id=193061650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk6/Chunk8" unique_id=187829490]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk6/Chunk8" unique_id=406408022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk6/Chunk8" unique_id=75681835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk6/Chunk8" unique_id=1881237139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk6/Chunk8" unique_id=1173532038]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk6/Chunk8" unique_id=1275054755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk9" type="Node3D" parent="MegaChunk6" unique_id=709444663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk6/Chunk9" unique_id=386155225]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk6/Chunk9" unique_id=1351596314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk6/Chunk9" unique_id=1233628098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk6/Chunk9" unique_id=1851198275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk6/Chunk9" unique_id=2124183959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk6/Chunk9" unique_id=1173839496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk6/Chunk9" unique_id=182392277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk6/Chunk9" unique_id=926921952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk6/Chunk9" unique_id=220506497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="MegaChunk7" type="Node3D" parent="." unique_id=1108245345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, -18)
+
+[node name="Chunk1" type="Node3D" parent="MegaChunk7" unique_id=1239766345]
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk7/Chunk1" unique_id=1222671542]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk7/Chunk1" unique_id=553994434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk7/Chunk1" unique_id=1442921624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk7/Chunk1" unique_id=306937695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk7/Chunk1" unique_id=955541432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk7/Chunk1" unique_id=407736671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk7/Chunk1" unique_id=806427320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk7/Chunk1" unique_id=1769299918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk7/Chunk1" unique_id=261363763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk2" type="Node3D" parent="MegaChunk7" unique_id=941743094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk7/Chunk2" unique_id=1548764835]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk7/Chunk2" unique_id=1926580296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk7/Chunk2" unique_id=1344052144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk7/Chunk2" unique_id=1756142281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk7/Chunk2" unique_id=1537835685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk7/Chunk2" unique_id=100417422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk7/Chunk2" unique_id=1033232433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk7/Chunk2" unique_id=207040418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk7/Chunk2" unique_id=484405654]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk3" type="Node3D" parent="MegaChunk7" unique_id=419890864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk7/Chunk3" unique_id=2018633985]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk7/Chunk3" unique_id=40562770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk7/Chunk3" unique_id=1372391430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk7/Chunk3" unique_id=1781532265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk7/Chunk3" unique_id=651955207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk7/Chunk3" unique_id=1376403497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk7/Chunk3" unique_id=495717115]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk7/Chunk3" unique_id=458167159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk7/Chunk3" unique_id=802903574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk4" type="Node3D" parent="MegaChunk7" unique_id=1778918786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk7/Chunk4" unique_id=371380660]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk7/Chunk4" unique_id=1156664964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk7/Chunk4" unique_id=1949129042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk7/Chunk4" unique_id=17728337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk7/Chunk4" unique_id=809154527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk7/Chunk4" unique_id=1572377170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk7/Chunk4" unique_id=893222155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk7/Chunk4" unique_id=252213587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk7/Chunk4" unique_id=2101163769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk5" type="Node3D" parent="MegaChunk7" unique_id=2084528000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk7/Chunk5" unique_id=941915536]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk7/Chunk5" unique_id=1765162531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk7/Chunk5" unique_id=650136302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk7/Chunk5" unique_id=988123084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk7/Chunk5" unique_id=754546465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk7/Chunk5" unique_id=1284029135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk7/Chunk5" unique_id=482513891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk7/Chunk5" unique_id=1870200543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk7/Chunk5" unique_id=228205841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk6" type="Node3D" parent="MegaChunk7" unique_id=2125156608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk7/Chunk6" unique_id=1263000561]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk7/Chunk6" unique_id=196133859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk7/Chunk6" unique_id=2110379994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk7/Chunk6" unique_id=579091554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk7/Chunk6" unique_id=255798483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk7/Chunk6" unique_id=1926227155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk7/Chunk6" unique_id=1228357677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk7/Chunk6" unique_id=589551158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk7/Chunk6" unique_id=308915055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk7" type="Node3D" parent="MegaChunk7" unique_id=855679727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk7/Chunk7" unique_id=1152755229]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk7/Chunk7" unique_id=957581379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk7/Chunk7" unique_id=1591655198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk7/Chunk7" unique_id=2026908483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk7/Chunk7" unique_id=697843506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk7/Chunk7" unique_id=2000823927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk7/Chunk7" unique_id=841973793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk7/Chunk7" unique_id=1642724955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk7/Chunk7" unique_id=274502095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk8" type="Node3D" parent="MegaChunk7" unique_id=284098359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk7/Chunk8" unique_id=1071854299]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk7/Chunk8" unique_id=2086819222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk7/Chunk8" unique_id=1857857599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk7/Chunk8" unique_id=500842714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk7/Chunk8" unique_id=1856565015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk7/Chunk8" unique_id=207632153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk7/Chunk8" unique_id=1371235012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk7/Chunk8" unique_id=1126722012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk7/Chunk8" unique_id=1348331272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk9" type="Node3D" parent="MegaChunk7" unique_id=692189456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk7/Chunk9" unique_id=1101960853]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk7/Chunk9" unique_id=838948848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk7/Chunk9" unique_id=583403160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk7/Chunk9" unique_id=51829081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk7/Chunk9" unique_id=1356556425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk7/Chunk9" unique_id=1461382979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk7/Chunk9" unique_id=1868248417]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk7/Chunk9" unique_id=2022229750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk7/Chunk9" unique_id=633452963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="MegaChunk8" type="Node3D" parent="." unique_id=1792299857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+
+[node name="Chunk1" type="Node3D" parent="MegaChunk8" unique_id=1021623273]
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk8/Chunk1" unique_id=1950460010]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk8/Chunk1" unique_id=143758527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk8/Chunk1" unique_id=892626724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk8/Chunk1" unique_id=1778727939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk8/Chunk1" unique_id=1258666897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk8/Chunk1" unique_id=387552869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk8/Chunk1" unique_id=1471630415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk8/Chunk1" unique_id=323564508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk8/Chunk1" unique_id=1463305592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk2" type="Node3D" parent="MegaChunk8" unique_id=624686332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk8/Chunk2" unique_id=1774261550]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk8/Chunk2" unique_id=706403107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk8/Chunk2" unique_id=248297338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk8/Chunk2" unique_id=1966854021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk8/Chunk2" unique_id=1148548528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk8/Chunk2" unique_id=434133129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk8/Chunk2" unique_id=105410273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk8/Chunk2" unique_id=1412124301]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk8/Chunk2" unique_id=1848706559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk3" type="Node3D" parent="MegaChunk8" unique_id=1477740291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk8/Chunk3" unique_id=14121900]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk8/Chunk3" unique_id=1043843307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk8/Chunk3" unique_id=1706864252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk8/Chunk3" unique_id=1429341035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk8/Chunk3" unique_id=165241417]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk8/Chunk3" unique_id=940555946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk8/Chunk3" unique_id=469537240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk8/Chunk3" unique_id=632442798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk8/Chunk3" unique_id=215974623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk4" type="Node3D" parent="MegaChunk8" unique_id=719697048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk8/Chunk4" unique_id=1982482532]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk8/Chunk4" unique_id=159093497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk8/Chunk4" unique_id=1147895665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk8/Chunk4" unique_id=1707750272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk8/Chunk4" unique_id=336123518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk8/Chunk4" unique_id=511628694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk8/Chunk4" unique_id=384566831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk8/Chunk4" unique_id=1841269358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk8/Chunk4" unique_id=1136264035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk5" type="Node3D" parent="MegaChunk8" unique_id=39088325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk8/Chunk5" unique_id=911123938]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk8/Chunk5" unique_id=1259068611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk8/Chunk5" unique_id=713168803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk8/Chunk5" unique_id=770555395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk8/Chunk5" unique_id=1294967736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk8/Chunk5" unique_id=2084332527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk8/Chunk5" unique_id=1764310153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk8/Chunk5" unique_id=572884666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk8/Chunk5" unique_id=396728112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk6" type="Node3D" parent="MegaChunk8" unique_id=1707817615]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk8/Chunk6" unique_id=125963245]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk8/Chunk6" unique_id=1541789649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk8/Chunk6" unique_id=383224939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk8/Chunk6" unique_id=1796215868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk8/Chunk6" unique_id=735811111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk8/Chunk6" unique_id=2027238095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk8/Chunk6" unique_id=1634657340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk8/Chunk6" unique_id=477884659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk8/Chunk6" unique_id=379495527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk7" type="Node3D" parent="MegaChunk8" unique_id=808157229]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk8/Chunk7" unique_id=1889822012]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk8/Chunk7" unique_id=1958866634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk8/Chunk7" unique_id=1538860165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk8/Chunk7" unique_id=1728571774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk8/Chunk7" unique_id=1846136884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk8/Chunk7" unique_id=711599739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk8/Chunk7" unique_id=2017057162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk8/Chunk7" unique_id=1877510332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk8/Chunk7" unique_id=1287369040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk8" type="Node3D" parent="MegaChunk8" unique_id=1683575877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk8/Chunk8" unique_id=1494118516]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk8/Chunk8" unique_id=1855764931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk8/Chunk8" unique_id=1494447948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk8/Chunk8" unique_id=1531865830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk8/Chunk8" unique_id=594357976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk8/Chunk8" unique_id=204516950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk8/Chunk8" unique_id=552133367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk8/Chunk8" unique_id=1681894393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk8/Chunk8" unique_id=366725933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk9" type="Node3D" parent="MegaChunk8" unique_id=1526590912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk8/Chunk9" unique_id=419830658]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk8/Chunk9" unique_id=511958938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk8/Chunk9" unique_id=1676135058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk8/Chunk9" unique_id=2067391961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk8/Chunk9" unique_id=806697218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk8/Chunk9" unique_id=1726272583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk8/Chunk9" unique_id=1544758282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk8/Chunk9" unique_id=115027792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk8/Chunk9" unique_id=1789301135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="MegaChunk9" type="Node3D" parent="." unique_id=1538541361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 18)
+
+[node name="Chunk1" type="Node3D" parent="MegaChunk9" unique_id=1581487683]
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk9/Chunk1" unique_id=1021535957]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk9/Chunk1" unique_id=370743089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk9/Chunk1" unique_id=1705004015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk9/Chunk1" unique_id=1985675707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk9/Chunk1" unique_id=140041831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk9/Chunk1" unique_id=435240827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk9/Chunk1" unique_id=1194826871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk9/Chunk1" unique_id=1822137633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk9/Chunk1" unique_id=325910956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk2" type="Node3D" parent="MegaChunk9" unique_id=1136210607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk9/Chunk2" unique_id=253692225]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk9/Chunk2" unique_id=1852295421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk9/Chunk2" unique_id=2117049342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk9/Chunk2" unique_id=2081346706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk9/Chunk2" unique_id=1844428589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk9/Chunk2" unique_id=2065829274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk9/Chunk2" unique_id=1917575206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk9/Chunk2" unique_id=1294372057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk9/Chunk2" unique_id=533825095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk3" type="Node3D" parent="MegaChunk9" unique_id=747108661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk9/Chunk3" unique_id=1221084948]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk9/Chunk3" unique_id=358749830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk9/Chunk3" unique_id=1315361763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk9/Chunk3" unique_id=1095904265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk9/Chunk3" unique_id=1669375535]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk9/Chunk3" unique_id=1708489395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk9/Chunk3" unique_id=149740876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk9/Chunk3" unique_id=1570623118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk9/Chunk3" unique_id=741507098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk4" type="Node3D" parent="MegaChunk9" unique_id=2005569433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk9/Chunk4" unique_id=770570306]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk9/Chunk4" unique_id=1757952847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk9/Chunk4" unique_id=83799325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk9/Chunk4" unique_id=2064833195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk9/Chunk4" unique_id=1973649863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk9/Chunk4" unique_id=1344076650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk9/Chunk4" unique_id=148000536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk9/Chunk4" unique_id=647940426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk9/Chunk4" unique_id=79558894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk5" type="Node3D" parent="MegaChunk9" unique_id=918523218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk9/Chunk5" unique_id=985858898]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk9/Chunk5" unique_id=493331544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk9/Chunk5" unique_id=1928887392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk9/Chunk5" unique_id=1645747438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk9/Chunk5" unique_id=234927124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk9/Chunk5" unique_id=345480486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk9/Chunk5" unique_id=401366525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk9/Chunk5" unique_id=1362341837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk9/Chunk5" unique_id=1261359974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk6" type="Node3D" parent="MegaChunk9" unique_id=1131844026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk9/Chunk6" unique_id=669396235]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk9/Chunk6" unique_id=1104107371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk9/Chunk6" unique_id=1461829087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk9/Chunk6" unique_id=144141795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk9/Chunk6" unique_id=245450459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk9/Chunk6" unique_id=720005178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk9/Chunk6" unique_id=677665263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk9/Chunk6" unique_id=364914441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk9/Chunk6" unique_id=140688671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk7" type="Node3D" parent="MegaChunk9" unique_id=1129253580]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk9/Chunk7" unique_id=1514428482]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk9/Chunk7" unique_id=418418018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk9/Chunk7" unique_id=15298040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk9/Chunk7" unique_id=273083312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk9/Chunk7" unique_id=553014838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk9/Chunk7" unique_id=124273119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk9/Chunk7" unique_id=836997808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk9/Chunk7" unique_id=419674764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk9/Chunk7" unique_id=1212855999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk8" type="Node3D" parent="MegaChunk9" unique_id=116902764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk9/Chunk8" unique_id=956900575]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk9/Chunk8" unique_id=1810316641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk9/Chunk8" unique_id=790373907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk9/Chunk8" unique_id=590084715]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk9/Chunk8" unique_id=1046301014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk9/Chunk8" unique_id=252619374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk9/Chunk8" unique_id=29380027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk9/Chunk8" unique_id=1136719573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk9/Chunk8" unique_id=1101525480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Chunk9" type="Node3D" parent="MegaChunk9" unique_id=544021645]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Mesh1" type="MeshInstance3D" parent="MegaChunk9/Chunk9" unique_id=186374829]
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh2" type="MeshInstance3D" parent="MegaChunk9/Chunk9" unique_id=1101434902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh3" type="MeshInstance3D" parent="MegaChunk9/Chunk9" unique_id=757581263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh4" type="MeshInstance3D" parent="MegaChunk9/Chunk9" unique_id=1644097294]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh5" type="MeshInstance3D" parent="MegaChunk9/Chunk9" unique_id=1124158227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh6" type="MeshInstance3D" parent="MegaChunk9/Chunk9" unique_id=666815779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh7" type="MeshInstance3D" parent="MegaChunk9/Chunk9" unique_id=1994698954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh8" type="MeshInstance3D" parent="MegaChunk9/Chunk9" unique_id=2095630890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")
+
+[node name="Mesh9" type="MeshInstance3D" parent="MegaChunk9/Chunk9" unique_id=1691447859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+material_override = ExtResource("2_mn261")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_3k4dg")

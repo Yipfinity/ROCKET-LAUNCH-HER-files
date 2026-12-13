@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b5ev38ta767nj"]
+
+[ext_resource type="Script" uid="uid://7p7bexhdhd5" path="res://transition_end.gd" id="1_syt8t"]
+[ext_resource type="AudioStream" uid="uid://b6crc6wayft2n" path="res://audio/dmg/kill(1).mp3" id="2_shv1k"]
+
+[node name="Transition_end" type="Node2D" unique_id=1317449059]
+script = ExtResource("1_syt8t")
+
+[node name="kill" type="AudioStreamPlayer" parent="." unique_id=1557320484]
+stream = ExtResource("2_shv1k")
+volume_db = 5.0
+
+[node name="Control" type="Control" parent="." unique_id=1904066795]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=1242138507]
+layout_mode = 0
+offset_left = -710.0
+offset_top = -560.0
+offset_right = 1824.0
+offset_bottom = 1221.0
+color = Color(0, 0, 0, 1)

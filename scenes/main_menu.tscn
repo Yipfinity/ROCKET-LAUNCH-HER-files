@@ -1,0 +1,279 @@
+[gd_scene format=3 uid="uid://bxhrq25g6ip6p"]
+
+[ext_resource type="Script" uid="uid://7mhheifr7c1r" path="res://scripts/main_menu.gd" id="1_1dfpl"]
+[ext_resource type="Script" uid="uid://cywptsy64r0op" path="res://scripts/camera.gd" id="1_gw5y6"]
+[ext_resource type="Script" uid="uid://d3dlo5rftuvxt" path="res://scripts/main_menu_manage.gd" id="1_l6cm7"]
+[ext_resource type="FontFile" uid="uid://ohl6du26a3dw" path="res://Abaddon Light.ttf" id="2_8ln24"]
+[ext_resource type="Texture2D" uid="uid://dcg4gm2mihjm" path="res://sprites/logo_correctcolor.png" id="2_ekxnf"]
+[ext_resource type="FontFile" uid="uid://cksa1eclunb7l" path="res://Abaddon Bold.ttf" id="2_oa1go"]
+[ext_resource type="StyleBox" uid="uid://diojvjdrn73ri" path="res://empty.tres" id="3_rtw2f"]
+[ext_resource type="Script" uid="uid://biosjm2q1y0ms" path="res://scripts/textbox.gd" id="3_tbmy8"]
+[ext_resource type="Script" uid="uid://b6gtdfft3b6rc" path="res://scripts/mainmenu_button.gd" id="4_tbmy8"]
+[ext_resource type="Script" uid="uid://cie5t0hnd8cr" path="res://scripts/texture_box.gd" id="8_tbmy8"]
+[ext_resource type="PackedScene" uid="uid://ua46f3nk1glo" path="res://scenes/settings.tscn" id="11_7b55j"]
+[ext_resource type="Script" uid="uid://dl5wpdsbgr3k4" path="res://scripts/world_environment.gd" id="11_lgwnu"]
+[ext_resource type="MeshLibrary" uid="uid://cn77d02iyo6f3" path="res://mesh_libraries/ml3.meshlib" id="12_flqon"]
+[ext_resource type="AudioStream" uid="uid://cr3u4g2qmguju" path="res://audio/music/freesound_community-water-ocean-waves-01-58360.mp3" id="13_1ajci"]
+[ext_resource type="PackedScene" uid="uid://dp0crcb6g710x" path="res://scenes/ocean.tscn" id="21_gw5y6"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_tbmy8"]
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+direction = Vector3(0, -1, 0)
+spread = 0.0
+initial_velocity_min = 8.0
+initial_velocity_max = 9.0
+gravity = Vector3(0, -200, 0)
+use_scale_3d = true
+scale_3d_min = Vector3(0.05, 1, 0.05)
+scale_3d_max = Vector3(0.15, 2, 0.15)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_jk1qb"]
+radial_segments = 8
+rings = 1
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_flqon"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_gldc4"]
+sky_material = SubResource("ProceduralSkyMaterial_flqon")
+radiance_size = 0
+
+[sub_resource type="Environment" id="Environment_rcqid"]
+background_energy_multiplier = 4.85
+sky = SubResource("Sky_gldc4")
+ambient_light_energy = 13.89
+reflected_light_source = 1
+tonemap_mode = 4
+tonemap_agx_white = 2.0
+tonemap_agx_contrast = 2.0
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0, 0, 0, 1)
+fog_density = 1.0
+fog_depth_curve = 0.5
+fog_depth_begin = 0.0
+fog_depth_end = 1500.0
+volumetric_fog_albedo = Color(0, 1, 1, 1)
+adjustment_enabled = true
+
+[node name="Main Menu" type="Node3D" unique_id=126725762]
+script = ExtResource("1_1dfpl")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=693324880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.2785034, 0)
+script = ExtResource("1_gw5y6")
+
+[node name="Control" type="Control" parent="Camera3D" unique_id=374960686]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6cm7")
+
+[node name="Play" type="Button" parent="Camera3D/Control" unique_id=1706738024]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -520.0
+offset_top = -80.0
+offset_right = 632.0
+offset_bottom = -26.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_8ln24")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("3_rtw2f")
+theme_override_styles/pressed = ExtResource("3_rtw2f")
+theme_override_styles/hover = ExtResource("3_rtw2f")
+theme_override_styles/disabled = ExtResource("3_rtw2f")
+theme_override_styles/focus = ExtResource("3_rtw2f")
+action_mode = 0
+text = "PLAY"
+alignment = 0
+icon_alignment = 1
+script = ExtResource("4_tbmy8")
+
+[node name="Skip" type="Button" parent="Camera3D/Control" unique_id=620944218]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -520.0
+offset_right = 632.0
+offset_bottom = 54.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_8ln24")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("3_rtw2f")
+theme_override_styles/pressed = ExtResource("3_rtw2f")
+theme_override_styles/hover = ExtResource("3_rtw2f")
+theme_override_styles/disabled = ExtResource("3_rtw2f")
+theme_override_styles/focus = ExtResource("3_rtw2f")
+action_mode = 0
+text = "SKIP TUTORIAL"
+alignment = 0
+icon_alignment = 1
+script = ExtResource("4_tbmy8")
+
+[node name="Options" type="Button" parent="Camera3D/Control" unique_id=621720132]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -520.0
+offset_top = 80.0
+offset_right = 632.0
+offset_bottom = 134.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_8ln24")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("3_rtw2f")
+theme_override_styles/pressed = ExtResource("3_rtw2f")
+theme_override_styles/hover = ExtResource("3_rtw2f")
+theme_override_styles/disabled = ExtResource("3_rtw2f")
+theme_override_styles/focus = ExtResource("3_rtw2f")
+action_mode = 0
+text = "OPTIONS"
+alignment = 0
+icon_alignment = 1
+script = ExtResource("4_tbmy8")
+
+[node name="Quit" type="Button" parent="Camera3D/Control" unique_id=1569893631]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -520.0
+offset_top = 160.0
+offset_right = 632.0
+offset_bottom = 214.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_8ln24")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("3_rtw2f")
+theme_override_styles/pressed = ExtResource("3_rtw2f")
+theme_override_styles/hover = ExtResource("3_rtw2f")
+theme_override_styles/disabled = ExtResource("3_rtw2f")
+theme_override_styles/focus = ExtResource("3_rtw2f")
+action_mode = 0
+text = "QUIT"
+alignment = 0
+icon_alignment = 1
+script = ExtResource("4_tbmy8")
+
+[node name="TextureRect" type="TextureRect" parent="Camera3D/Control" unique_id=972934015]
+layout_mode = 0
+offset_left = -531.0
+offset_top = -281.0
+offset_right = 399.0
+offset_bottom = -163.0
+texture = ExtResource("2_ekxnf")
+script = ExtResource("8_tbmy8")
+
+[node name="Label" type="Label" parent="Camera3D/Control" unique_id=755802947]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -93.0
+offset_top = 299.0
+offset_right = 934.0
+offset_bottom = 344.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_oa1go")
+theme_override_font_sizes/font_size = 20
+text = "MADE FOR THE MFG GAMBLER'S JAM"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_tbmy8")
+
+[node name="Label2" type="Label" parent="Camera3D/Control" unique_id=334547876]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1036.0
+offset_top = 302.0
+offset_right = -9.0
+offset_bottom = 347.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_oa1go")
+theme_override_font_sizes/font_size = 20
+text = "V1.0"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_tbmy8")
+
+[node name="Settings" parent="Camera3D/Control" unique_id=1792637969 instance=ExtResource("11_7b55j")]
+layout_mode = 1
+
+[node name="Emitter1" type="GPUParticles3D" parent="Camera3D" unique_id=1632144941]
+transform = Transform3D(-5.6205533e-07, 0, 19.814445, 0, 1, 0, -12.858327, 0, -8.66117e-07, -0.24300146, 15.071903, -13.548739)
+transparency = 0.6
+cast_shadow = 0
+amount = 2048
+lifetime = 0.5
+fixed_fps = 20
+fract_delta = false
+collision_base_size = 0.0
+process_material = SubResource("ParticleProcessMaterial_tbmy8")
+draw_pass_1 = SubResource("CylinderMesh_jk1qb")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=801776654]
+environment = SubResource("Environment_rcqid")
+script = ExtResource("11_lgwnu")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1679912289]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.5910645, 12.995993, -11.510311)
+light_color = Color(0.5132329, 0.5132329, 0.5132329, 1)
+shadow_enabled = true
+shadow_bias = 1.0
+shadow_blur = 0.01
+sky_mode = 1
+
+[node name="Gridmap" type="GridMap" parent="." unique_id=1627902291]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -2, -0.6, -20)
+mesh_library = ExtResource("12_flqon")
+cell_size = Vector3(1, 1, 1)
+data = {
+"cells": PackedInt32Array(4, 1, 0, 4, 2, 0, 4, 3, 0, 4, 4, 0, 4, 5, 0, 4, 6, 0, 3, 6, 0, 3, 7, 0, 2, 7, 0, 2, 8, 0, 2, 6, 0, 3, 5, 0, 1, 7, 0, 1, 8, 0, -65531, 1, 0, -65531, 2, 0, -65531, 3, 0, -65531, 0, 0, 6, 4, 0, 6, 3, 0, 6, 2, 0, 6, 1, 0, 6, 0, 0, 6, 65535, 0, 6, 65534, 0, 5, 3, 0, 5, 2, 0, 5, 1, 0, 5, 0, 0, 5, 65535, 0, 7, 1, 0, 7, 2, 0, 7, 3, 0, 5, 4, 0, 8, 1, 0, 6, 5, 0, 5, 5, 0, 7, 0, 0, 7, 65535, 0, 7, 65534, 0, 8, 0, 0, 8, 2, 0, 5, 65534, 0, 6, 65533, 0, 7, 65533, 0, 5, 65533, 0, 5, 65532, 0, 4, 65532, 0, 6, 65532, 0, 6, 65531, 0, 5, 65531, 0, 4, 65531, 0, 8, 65535, 0, 8, 65534, 0, 8, 65533, 0, 8, 65532, 0, 7, 65532, 0, 7, 65531, 0, 6, 65530, 0, 6, 65529, 0, 5, 65529, 0, 4, 65529, 0, 3, 65529, 0, 3, 65530, 0, 2, 65530, 0, 4, 65530, 0, 5, 65530, 0, 2, 65529, 0, 1, 65529, 0, 1, 65528, 0, 2, 65528, 0, 3, 65527, 0, 4, 65527, 0, 4, 65528, 0, 5, 65528, 0, 0, 65528, 0, 65535, 65527, 0, 0, 65527, 0, 1, 65527, 0, 2, 65527, 0, 5, 65527, 0, 1, 65526, 0, 2, 65526, 0, 3, 65526, 0, 4, 65526, 0, 3, 65528, 0, 0, 65526, 0, 65535, 65526, 0, 65535, 65525, 0, 65535, 65524, 0, 0, 65524, 0, 1, 65524, 0, 2, 65524, 0, 3, 65524, 0, 3, 65525, 0, 2, 65525, 0, 1, 65525, 0, 0, 65525, 0, 2, 65523, 0, 1, 65523, 0, 3, 65523, 0, 4, 65524, 0, 4, 65525, 0, 5, 65525, 0, 5, 65526, 0, 7, 65529, 0, 8, 65529, 0, 8, 65530, 0, 6, 65528, 0, 7, 65530, 0, 8, 65531, 0, 65539, 65525, 0, 65540, 65525, 0, 65541, 65525, 0, 65541, 65526, 0, 65540, 65526, 0, 65540, 65527, 0, 65539, 65527, 0, 65538, 65527, 0, 65538, 65526, 0, 65539, 65526, 0, 65542, 65526, 0, 65542, 65527, 0, 65541, 65527, 0, 65541, 65528, 0, 65542, 65528, 0, 65543, 65528, 0, 65543, 65529, 0, 65543, 65530, 0, 65542, 65530, 0, 65542, 65529, 0, 65541, 65529, 0, 65544, 65529, 0, 65545, 65529, 0, 65546, 65530, 0, 65546, 65531, 0, 65545, 65531, 0, 65544, 65530, 0, 65543, 65531, 0, 65544, 65531, 0, 65544, 65532, 0, 65545, 65533, 0, 65545, 65534, 0, 65544, 65533, 0, 65545, 65535, 0, 65545, 0, 0, 65545, 1, 0, 65545, 2, 0, 65545, 3, 0, 65544, 3, 0, 65546, 65535, 0, 65546, 65534, 0, 65546, 0, 0, 65544, 4, 0, 65544, 5, 0, 65543, 5, 0, 65543, 4, 0, 65544, 2, 0, 65544, 1, 0, 65545, 65532, 0, 65544, 65534, 0, 65544, 65535, 0, 65544, 0, 0, 131074, 65527, 0, 131074, 65526, 0, 131075, 65526, 0, 131075, 65527, 0, 131076, 65527, 0, 131076, 65526, 0, 131077, 65526, 0, 131077, 65527, 0, 131078, 65527, 0, 131078, 65528, 0, 131077, 65528, 0, 131078, 65529, 0, 131078, 65530, 0, 131079, 65530, 0, 131079, 65531, 0, 131080, 65530, 0, 131081, 65530, 0, 131081, 65529, 0, 131081, 65531, 0, 131080, 65531, 0, 131079, 65529, 0, 131081, 65532, 0, 131082, 65532, 0, 131082, 65533, 0, 131082, 65534, 0, 131082, 65535, 0, 131081, 65535, 0, 131081, 65534, 0, 131081, 65533, 0, 131081, 0, 0, 131080, 1, 0, 131080, 65533, 0, 131080, 65532, 0, 131082, 0, 0, 131081, 1, 0, 131081, 2, 0, 131081, 3, 0, 131080, 3, 0, 131080, 4, 0, 131081, 4, 0, 131080, 0, 0, 131080, 65535, 0, 131080, 65534, 0, 196611, 65526, 0, 196611, 65527, 0, 196612, 65527, 0, 196612, 65526, 0, 196613, 65526, 0, 196613, 65525, 0, 196610, 65526, 0, 196613, 65527, 0, 196614, 65527, 0, 196615, 65527, 0, 196615, 65528, 0, 196616, 65528, 0, 196616, 65529, 0, 196617, 65529, 0, 196615, 65529, 0, 196614, 65528, 0, 196616, 65530, 0, 196617, 65530, 0, 196617, 65531, 0, 196618, 65532, 0, 196618, 65533, 0, 196618, 65534, 0, 196619, 65535, 0, 196619, 0, 0, 196618, 65535, 0, 196617, 65533, 0, 196616, 65532, 0, 196616, 65531, 0, 196615, 65531, 0, 196615, 65530, 0, 196616, 65533, 0, 196616, 65534, 0, 196617, 65535, 0, 196617, 0, 0, 196616, 3, 0, 196618, 0, 0, 196618, 1, 0, 196618, 2, 0, 196617, 3, 0, 196616, 4, 0, 196617, 1, 0, 196617, 2, 0, 262150, 65528, 0, 262151, 65528, 0, 262152, 65528, 0, 262152, 65529, 0, 262152, 65530, 0, 262151, 65530, 0, 262151, 65529, 0, 262150, 65529, 0, 262151, 65531, 0, 262152, 65531, 0, 262152, 65532, 0, 262152, 65533, 0, 262153, 65533, 0, 262153, 65531, 0, 262154, 65532, 0, 262154, 65533, 0, 262154, 65534, 0, 262154, 65535, 0, 262154, 0, 0, 262154, 1, 0, 262155, 1, 0, 262153, 65535, 0, 262153, 65534, 0, 262155, 65535, 0, 262153, 1, 0, 262153, 2, 0, 262152, 2, 0, 262152, 1, 0, 262153, 0, 0, 262154, 2, 0, 262153, 3, 0, 262154, 3, 0, 262155, 2, 0, 262156, 1, 0, 262155, 0, 0, 262155, 65534, 0, 262153, 65532, 0, 262154, 65528, 0, 262154, 65529, 0, 327686, 65529, 0, 327687, 65529, 0, 327688, 65529, 0, 327688, 65530, 0, 327688, 65531, 0, 327688, 65532, 0, 327689, 65531, 0, 327689, 65532, 0, 327690, 65533, 0, 327690, 65534, 0, 327691, 65535, 0, 327691, 0, 0, 327691, 1, 0, 327690, 0, 0, 327690, 65535, 0, 327690, 1, 0, 327690, 2, 0, 327690, 3, 0)
+}
+metadata/_editor_floor_ = Vector3(0, 5, 1)
+
+[node name="Ocean2" type="AudioStreamPlayer" parent="." unique_id=988387266]
+stream = ExtResource("13_1ajci")
+volume_db = 5.0
+autoplay = true
+
+[node name="Rain" type="AudioStreamPlayer" parent="." unique_id=1267590609]
+volume_db = -16.0
+autoplay = true
+
+[node name="Ocean" parent="." unique_id=1489228586 instance=ExtResource("21_gw5y6")]
+
+[connection signal="pressed" from="Camera3D/Control/Play" to="Camera3D/Control" method="_on_play_pressed"]
+[connection signal="pressed" from="Camera3D/Control/Skip" to="Camera3D/Control" method="_on_skip_pressed"]
+[connection signal="pressed" from="Camera3D/Control/Options" to="Camera3D/Control" method="_on_options_pressed"]
+[connection signal="pressed" from="Camera3D/Control/Quit" to="Camera3D/Control" method="_on_quit_pressed"]

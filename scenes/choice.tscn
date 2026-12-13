@@ -1,0 +1,244 @@
+[gd_scene format=3 uid="uid://cw8iy6clfqcgl"]
+
+[ext_resource type="Script" uid="uid://c6p18yxhdq47c" path="res://scripts/choice_ui.gd" id="1_8qvna"]
+[ext_resource type="StyleBox" uid="uid://diojvjdrn73ri" path="res://empty.tres" id="1_yhyp7"]
+[ext_resource type="FontFile" uid="uid://cksa1eclunb7l" path="res://Abaddon Bold.ttf" id="2_3iiop"]
+[ext_resource type="FontFile" uid="uid://ohl6du26a3dw" path="res://Abaddon Light.ttf" id="3_1ycek"]
+[ext_resource type="Script" uid="uid://biosjm2q1y0ms" path="res://scripts/textbox.gd" id="3_jt4bu"]
+[ext_resource type="Script" uid="uid://clej4p10r2ywm" path="res://scripts/buttonbox.gd" id="6_1ycek"]
+[ext_resource type="Script" uid="uid://dl5wpdsbgr3k4" path="res://scripts/world_environment.gd" id="7_6upae"]
+[ext_resource type="Texture2D" uid="uid://xl35ok78ajkr" path="res://sprites/badly-animated-hair1.png" id="8_0x5p5"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_e3iho"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_a6een"]
+sky_material = SubResource("ProceduralSkyMaterial_e3iho")
+radiance_size = 0
+
+[sub_resource type="Environment" id="Environment_s4tiv"]
+background_mode = 1
+background_color = Color(1, 0, 0, 1)
+background_energy_multiplier = 4.85
+sky = SubResource("Sky_a6een")
+ambient_light_color = Color(1, 0, 0, 1)
+ambient_light_energy = 13.89
+reflected_light_source = 1
+tonemap_mode = 4
+tonemap_agx_white = 2.0
+tonemap_agx_contrast = 2.0
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.54509807, 0.54509807, 0.54509807, 1)
+fog_density = 1.0
+fog_depth_curve = 0.5
+fog_depth_begin = 0.0
+fog_depth_end = 1500.0
+volumetric_fog_albedo = Color(0, 1, 1, 1)
+adjustment_enabled = true
+adjustment_brightness = 2.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ceh7y"]
+atlas = ExtResource("8_0x5p5")
+region = Rect2(0, 0, 256, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjdno"]
+atlas = ExtResource("8_0x5p5")
+region = Rect2(256, 0, 256, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w5arn"]
+atlas = ExtResource("8_0x5p5")
+region = Rect2(512, 0, 256, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ckm3r"]
+atlas = ExtResource("8_0x5p5")
+region = Rect2(768, 0, 256, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jesr7"]
+atlas = ExtResource("8_0x5p5")
+region = Rect2(1024, 0, 256, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o34g4"]
+atlas = ExtResource("8_0x5p5")
+region = Rect2(1280, 0, 256, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j0vka"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ceh7y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gjdno")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w5arn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ckm3r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jesr7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o34g4")
+}],
+"loop": 1,
+"name": &"hair",
+"speed": 10.0
+}]
+
+[node name="Choice" type="Node3D" unique_id=1637835412]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=336318577]
+
+[node name="Control" type="Control" parent="Camera3D" unique_id=1897399459]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8qvna")
+
+[node name="ColorRect" type="ColorRect" parent="Camera3D/Control" unique_id=1259178894]
+layout_mode = 0
+offset_left = -1962.0
+offset_top = -1066.0
+offset_right = 2002.0
+offset_bottom = 1106.0
+color = Color(0, 0, 0.21568628, 0.78431374)
+
+[node name="Label" type="Label" parent="Camera3D/Control" unique_id=736287736]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -180.0
+offset_right = 576.0
+offset_bottom = -90.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_3iiop")
+theme_override_font_sizes/font_size = 80
+text = "IS THAT ALL?"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_jt4bu")
+
+[node name="Note" type="Label" parent="Camera3D/Control" unique_id=574628143]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = 180.0
+offset_right = 576.0
+offset_bottom = 270.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_3iiop")
+theme_override_font_sizes/font_size = 25
+text = "LEAVING NOW WILL GRANT YOU:"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_jt4bu")
+
+[node name="PTS" type="Label" parent="Camera3D/Control" unique_id=1774827885]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = 220.0
+offset_right = 576.0
+offset_bottom = 310.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_1ycek")
+theme_override_font_sizes/font_size = 25
+text = "LEAVING NOW WILL GRANT YOU:"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_jt4bu")
+
+[node name="Proceed" type="Button" parent="Camera3D/Control" unique_id=225905106]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -40.0
+offset_right = 576.0
+offset_bottom = 14.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_1ycek")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("1_yhyp7")
+theme_override_styles/pressed = ExtResource("1_yhyp7")
+theme_override_styles/hover = ExtResource("1_yhyp7")
+theme_override_styles/disabled = ExtResource("1_yhyp7")
+theme_override_styles/focus = ExtResource("1_yhyp7")
+action_mode = 0
+text = "NOT YET."
+icon_alignment = 1
+script = ExtResource("6_1ycek")
+
+[node name="Stop" type="Button" parent="Camera3D/Control" unique_id=1964105108]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = 60.0
+offset_right = 576.0
+offset_bottom = 114.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_1ycek")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("1_yhyp7")
+theme_override_styles/pressed = ExtResource("1_yhyp7")
+theme_override_styles/hover = ExtResource("1_yhyp7")
+theme_override_styles/disabled = ExtResource("1_yhyp7")
+theme_override_styles/focus = ExtResource("1_yhyp7")
+action_mode = 0
+text = "ABSOLUTELY."
+icon_alignment = 1
+script = ExtResource("6_1ycek")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=181850261]
+environment = SubResource("Environment_s4tiv")
+script = ExtResource("7_6upae")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=965848881]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -87.43234, 2.4826295, 0)
+light_color = Color(0.5132329, 0.5132329, 0.5132329, 1)
+shadow_enabled = true
+shadow_bias = 1.0
+shadow_blur = 0.01
+sky_mode = 1
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=197421258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.097556114, -0.34310532, -1.2807531)
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_j0vka")
+animation = &"hair"
+autoplay = "hair"
+
+[connection signal="pressed" from="Camera3D/Control/Proceed" to="Camera3D/Control" method="_on_proceed_pressed"]
+[connection signal="pressed" from="Camera3D/Control/Stop" to="Camera3D/Control" method="_on_stop_pressed"]

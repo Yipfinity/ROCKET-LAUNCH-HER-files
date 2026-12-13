@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bpkh0hbvp61u7"]
+
+[ext_resource type="Texture2D" uid="uid://cgrmnyr74faa5" path="res://sprites/explosion_place.png" id="1_yolkx"]
+
+[resource]
+shading_mode = 0
+diffuse_mode = 3
+specular_mode = 2
+disable_ambient_light = true
+albedo_color = Color(1, 0, 0, 1)
+albedo_texture = ExtResource("1_yolkx")
+albedo_texture_force_srgb = true
+texture_filter = 0
+texture_repeat = false
+billboard_keep_scale = true

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c1p71lp30ee5h"]
+
+[ext_resource type="Script" uid="uid://dso8t53rjs7p7" path="res://transition_begin.gd" id="1_47i5t"]
+
+[node name="Transition_begin" type="Node2D" unique_id=831562244]
+script = ExtResource("1_47i5t")
+
+[node name="Control" type="Control" parent="." unique_id=1736594110]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=855902644]
+layout_mode = 0
+offset_left = -710.0
+offset_top = -560.0
+offset_right = 1824.0
+offset_bottom = 1221.0
+color = Color(0, 0, 0, 1)

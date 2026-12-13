@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://cxmy8ly1k6m41"]
+
+[ext_resource type="Script" uid="uid://ciaboblpcub4d" path="res://scripts/game_over.gd" id="1_xeevv"]
+[ext_resource type="Script" uid="uid://dbu8nmapxc00s" path="res://scripts/deathscreen.gd" id="2_2jtsn"]
+[ext_resource type="AudioStream" uid="uid://boayq4wog4ddd" path="res://audio/death/dead.wav" id="2_wqhvx"]
+[ext_resource type="FontFile" uid="uid://cksa1eclunb7l" path="res://Abaddon Bold.ttf" id="3_8bugq"]
+[ext_resource type="Script" uid="uid://biosjm2q1y0ms" path="res://scripts/textbox.gd" id="4_wawo4"]
+[ext_resource type="FontFile" uid="uid://ohl6du26a3dw" path="res://Abaddon Light.ttf" id="5_56v3a"]
+[ext_resource type="StyleBox" uid="uid://diojvjdrn73ri" path="res://empty.tres" id="6_o57t2"]
+[ext_resource type="Script" uid="uid://clej4p10r2ywm" path="res://scripts/buttonbox.gd" id="7_uq3qu"]
+
+[node name="Game_Over" type="Node3D" unique_id=425350744]
+script = ExtResource("1_xeevv")
+
+[node name="Control" type="Control" parent="." unique_id=1967820517]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BG" type="ColorRect" parent="Control" unique_id=453961885]
+layout_mode = 0
+offset_left = -1577.0
+offset_top = -1130.0
+offset_right = 1617.0
+offset_bottom = 1170.0
+color = Color(0, 0, 0, 1)
+
+[node name="Flash" type="ColorRect" parent="Control" unique_id=1733318657]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1597.0
+offset_top = -1150.0
+offset_right = 1597.0
+offset_bottom = 1150.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+
+[node name="Deathscreen" type="Control" parent="." unique_id=945877266]
+visible = false
+z_index = 20
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_2jtsn")
+
+[node name="Quote" type="Label" parent="Deathscreen" unique_id=1745155396]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -56.5
+offset_right = 576.0
+offset_bottom = 56.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_8bugq")
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_wawo4")
+
+[node name="Main Menu" type="Button" parent="Deathscreen" unique_id=343707472]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = 260.0
+offset_right = 576.0
+offset_bottom = 314.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("5_56v3a")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("6_o57t2")
+theme_override_styles/pressed = ExtResource("6_o57t2")
+theme_override_styles/hover = ExtResource("6_o57t2")
+theme_override_styles/disabled = ExtResource("6_o57t2")
+theme_override_styles/focus = ExtResource("6_o57t2")
+action_mode = 0
+text = "BACK TO MAIN MENU"
+icon_alignment = 1
+script = ExtResource("7_uq3qu")
+
+[node name="dead" type="AudioStreamPlayer" parent="." unique_id=1250893470]
+stream = ExtResource("2_wqhvx")
+autoplay = true
+
+[connection signal="pressed" from="Deathscreen/Main Menu" to="Deathscreen" method="_on_main_menu_pressed"]

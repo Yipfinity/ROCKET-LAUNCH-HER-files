@@ -1,0 +1,324 @@
+[gd_scene format=3 uid="uid://dexdid1xb65ae"]
+
+[ext_resource type="Script" uid="uid://b5glw5t47vuvl" path="res://scripts/victory.gd" id="1_73dpb"]
+[ext_resource type="PackedScene" uid="uid://dp0crcb6g710x" path="res://scenes/ocean.tscn" id="1_faxov"]
+[ext_resource type="Script" uid="uid://dl5wpdsbgr3k4" path="res://scripts/world_environment.gd" id="2_hl81x"]
+[ext_resource type="PackedScene" uid="uid://bhlkpuveue3oi" path="res://scenes/player.tscn" id="3_hl81x"]
+[ext_resource type="FontFile" uid="uid://cksa1eclunb7l" path="res://Abaddon Bold.ttf" id="5_5hn41"]
+[ext_resource type="Script" uid="uid://dmcs448ob4otr" path="res://scripts/victory_label.gd" id="5_n2k88"]
+[ext_resource type="Script" uid="uid://biosjm2q1y0ms" path="res://scripts/textbox.gd" id="6_n2k88"]
+[ext_resource type="FontFile" uid="uid://ohl6du26a3dw" path="res://Abaddon Light.ttf" id="8_eaoty"]
+[ext_resource type="StyleBox" uid="uid://diojvjdrn73ri" path="res://empty.tres" id="9_aeqvq"]
+[ext_resource type="Script" uid="uid://clej4p10r2ywm" path="res://scripts/buttonbox.gd" id="10_rlw0o"]
+[ext_resource type="AudioStream" uid="uid://cpmd3yoxo4bem" path="res://audio/piano/piano1.wav" id="11_m35g4"]
+[ext_resource type="AudioStream" uid="uid://dhoy5rvlh7ggd" path="res://audio/piano/piano3.wav" id="12_wdhy8"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_73dpb"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_nakos"]
+sky_material = SubResource("ProceduralSkyMaterial_73dpb")
+radiance_size = 0
+
+[sub_resource type="Environment" id="Environment_g6lwx"]
+background_energy_multiplier = 4.85
+sky = SubResource("Sky_nakos")
+ambient_light_energy = 13.89
+reflected_light_source = 1
+tonemap_mode = 4
+tonemap_agx_white = 2.0
+tonemap_agx_contrast = 2.0
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.48633474, 0.922297, 0.99999994, 1)
+fog_density = 1.0
+fog_depth_curve = 0.5
+fog_depth_begin = 0.0
+fog_depth_end = 1500.0
+volumetric_fog_albedo = Color(0, 1, 1, 1)
+adjustment_enabled = true
+
+[node name="Victory" type="Node3D" unique_id=604804176]
+process_mode = 1
+script = ExtResource("1_73dpb")
+
+[node name="Ocean" parent="." unique_id=1489228586 instance=ExtResource("1_faxov")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1417919319]
+process_mode = 1
+environment = SubResource("Environment_g6lwx")
+script = ExtResource("2_hl81x")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=517996105]
+process_mode = 1
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -87.43234, 2.4826295, 0)
+light_color = Color(0.5132329, 0.5132329, 0.5132329, 1)
+shadow_enabled = true
+shadow_bias = 1.0
+shadow_blur = 0.01
+sky_mode = 1
+
+[node name="Player" parent="." unique_id=287552725 instance=ExtResource("3_hl81x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.7101574, 0)
+
+[node name="Control" type="Control" parent="." unique_id=1224843489]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("5_n2k88")
+
+[node name="Label" type="Label" parent="Control" unique_id=232879922]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -20.0
+offset_right = 576.0
+offset_bottom = 70.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("5_5hn41")
+theme_override_font_sizes/font_size = 100
+text = "WRATH ESCAPED"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Final" type="Control" parent="Control" unique_id=1545424473]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Control/Final" unique_id=990961695]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -310.0
+offset_right = 576.0
+offset_bottom = -197.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("5_5hn41")
+theme_override_font_sizes/font_size = 100
+text = "STATISTICS"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Kills" type="Label" parent="Control/Final" unique_id=1426422861]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -550.0
+offset_top = -190.0
+offset_right = 602.0
+offset_bottom = -77.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("5_5hn41")
+theme_override_font_sizes/font_size = 64
+text = "ENEMIES KILLED"
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Waves" type="Label" parent="Control/Final" unique_id=1832356875]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -550.0
+offset_top = -90.0
+offset_right = 602.0
+offset_bottom = 23.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("5_5hn41")
+theme_override_font_sizes/font_size = 64
+text = "WAVES SURVIVED"
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Time" type="Label" parent="Control/Final" unique_id=1490920638]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -550.0
+offset_top = 10.0
+offset_right = 602.0
+offset_bottom = 123.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("5_5hn41")
+theme_override_font_sizes/font_size = 64
+text = "TIME SURVIVED"
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Points" type="Label" parent="Control/Final" unique_id=1837987253]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -550.0
+offset_top = 110.0
+offset_right = 602.0
+offset_bottom = 223.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("5_5hn41")
+theme_override_font_sizes/font_size = 64
+text = "TOTAL POINTS"
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Val1" type="Label" parent="Control/Final" unique_id=703820576]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -190.0
+offset_right = 576.0
+offset_bottom = -77.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_eaoty")
+theme_override_font_sizes/font_size = 64
+text = "67"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Val2" type="Label" parent="Control/Final" unique_id=1215371825]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -90.0
+offset_right = 576.0
+offset_bottom = 23.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_eaoty")
+theme_override_font_sizes/font_size = 64
+text = "67"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Val3" type="Label" parent="Control/Final" unique_id=1469145752]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = 10.0
+offset_right = 576.0
+offset_bottom = 123.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_eaoty")
+theme_override_font_sizes/font_size = 64
+text = "67"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Val4" type="Label" parent="Control/Final" unique_id=1810338818]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = 110.0
+offset_right = 576.0
+offset_bottom = 223.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_eaoty")
+theme_override_font_sizes/font_size = 64
+text = "67"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Disclaim" type="Label" parent="Control/Final" unique_id=338958568]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -583.0
+offset_top = -255.0
+offset_right = 569.0
+offset_bottom = -142.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("5_5hn41")
+theme_override_font_sizes/font_size = 20
+text = "i'm too lazy to figure out how to add save data so
+take a screenshot of this screen instead i suppose"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("6_n2k88")
+
+[node name="Main Menu" type="Button" parent="Control/Final" unique_id=184936389]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = 260.0
+offset_right = 576.0
+offset_bottom = 314.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_eaoty")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("9_aeqvq")
+theme_override_styles/pressed = ExtResource("9_aeqvq")
+theme_override_styles/hover = ExtResource("9_aeqvq")
+theme_override_styles/disabled = ExtResource("9_aeqvq")
+theme_override_styles/focus = ExtResource("9_aeqvq")
+action_mode = 0
+text = "BACK TO MAIN MENU"
+icon_alignment = 1
+script = ExtResource("10_rlw0o")
+
+[node name="Piano1" type="AudioStreamPlayer" parent="." unique_id=2013324679]
+stream = ExtResource("11_m35g4")
+autoplay = true
+
+[node name="Piano2" type="AudioStreamPlayer" parent="." unique_id=530364203]
+stream = ExtResource("12_wdhy8")
+autoplay = true
+
+[connection signal="pressed" from="Control/Final/Main Menu" to="Control" method="_on_main_menu_pressed"]

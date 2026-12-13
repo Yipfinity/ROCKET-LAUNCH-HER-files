@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dg3lg6jc3sros"]
+
+[ext_resource type="Texture2D" uid="uid://ct2fljcrhbdnf" path="res://sprites/smoke_place.png" id="1_4y4aq"]
+
+[resource]
+albedo_texture = ExtResource("1_4y4aq")

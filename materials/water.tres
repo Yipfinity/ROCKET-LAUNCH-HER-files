@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://rkaj2ntbp3jw"]
+
+[ext_resource type="Texture2D" uid="uid://dhimisedwo363" path="res://sprites/ocean_blue.png" id="1_6gfwt"]
+
+[resource]
+shading_mode = 0
+albedo_texture = ExtResource("1_6gfwt")
+texture_filter = 0
+proximity_fade_distance = 277.32
+distance_fade_max_distance = 5.0

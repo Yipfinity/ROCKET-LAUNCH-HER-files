@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://jy7bk8223yfb"]
+
+[ext_resource type="Script" uid="uid://b8fvxe4n6t4r4" path="res://scripts/cutout_behavior.gd" id="1_nucq2"]
+[ext_resource type="Script" uid="uid://5snpn7jagk42" path="res://scripts/hurtbox.gd" id="2_mvaro"]
+[ext_resource type="Texture2D" uid="uid://dbxfes0bamu7c" path="res://sprites/cutout.png" id="3_nucq2"]
+[ext_resource type="Texture2D" uid="uid://btbiy6wwuehu3" path="res://sprites/enemymarker_place.png" id="4_xlf75"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dqkch"]
+size = Vector3(0.8, 1.875, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qhqgy"]
+size = Vector3(0.7, 1.9153321, 0.7)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_710tm"]
+
+[node name="Cutout" type="CharacterBody3D" unique_id=1817010171]
+process_mode = 1
+script = ExtResource("1_nucq2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1773119577]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0.15, 0)
+shape = SubResource("BoxShape3D_dqkch")
+
+[node name="Hurtbox" type="Area3D" parent="." unique_id=226107250]
+collision_layer = 32
+collision_mask = 16
+script = ExtResource("2_mvaro")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox" unique_id=1739238726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18036622, 0)
+shape = SubResource("BoxShape3D_qhqgy")
+debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1256437400]
+transform = Transform3D(2.113866, 0, 0, 0, 2.2055984, 0, 0, 0, 5.974, 0, -0.6220895, 0)
+cast_shadow = 0
+offset = Vector2(0, 58)
+billboard = 1
+texture_filter = 0
+texture = ExtResource("3_nucq2")
+
+[node name="Marker" type="Sprite3D" parent="." unique_id=1872028688]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0.17017698, 0)
+sorting_offset = 9999.0
+transparency = 0.5
+cast_shadow = 0
+billboard = 1
+double_sided = false
+no_depth_test = true
+fixed_size = true
+texture_filter = 0
+render_priority = 127
+texture = ExtResource("4_xlf75")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=157812098]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
+cast_shadow = 3
+mesh = SubResource("CapsuleMesh_710tm")
+
+[connection signal="area_entered" from="Hurtbox" to="Hurtbox" method="_on_area_entered"]

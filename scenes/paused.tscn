@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://bmf2kn7fjf0b0"]
+
+[ext_resource type="Script" uid="uid://bq2hiykkb58w8" path="res://scripts/paused.gd" id="1_do6x5"]
+[ext_resource type="Texture2D" uid="uid://golpbsd2tpe4" path="res://sprites/ocean.png" id="2_ulj5s"]
+[ext_resource type="Script" uid="uid://enrdl00obni0" path="res://scripts/paused_ocean.gd" id="3_t5p76"]
+[ext_resource type="FontFile" uid="uid://cksa1eclunb7l" path="res://Abaddon Bold.ttf" id="4_pes1n"]
+[ext_resource type="Script" uid="uid://biosjm2q1y0ms" path="res://scripts/textbox.gd" id="5_pmk1a"]
+[ext_resource type="FontFile" uid="uid://ohl6du26a3dw" path="res://Abaddon Light.ttf" id="6_wpsht"]
+[ext_resource type="StyleBox" uid="uid://diojvjdrn73ri" path="res://empty.tres" id="7_ir23l"]
+[ext_resource type="Script" uid="uid://clej4p10r2ywm" path="res://scripts/buttonbox.gd" id="8_qjtdw"]
+[ext_resource type="PackedScene" uid="uid://ua46f3nk1glo" path="res://scenes/settings.tscn" id="9_smf7g"]
+
+[node name="Paused" type="Control" unique_id=2019071909]
+process_mode = 3
+visible = false
+z_index = 99
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_do6x5")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=888465736]
+modulate = Color(1, 1, 1, 0.34901962)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -598.0
+offset_right = 2245.0
+offset_bottom = 648.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ulj5s")
+stretch_mode = 1
+script = ExtResource("3_t5p76")
+
+[node name="Label" type="Label" parent="." unique_id=1860070386]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -180.0
+offset_right = 576.0
+offset_bottom = -90.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("4_pes1n")
+theme_override_font_sizes/font_size = 80
+text = "PAUSED"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5_pmk1a")
+
+[node name="Options" type="Button" parent="." unique_id=2142501135]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -40.0
+offset_right = 576.0
+offset_bottom = 14.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_wpsht")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("7_ir23l")
+theme_override_styles/pressed = ExtResource("7_ir23l")
+theme_override_styles/hover = ExtResource("7_ir23l")
+theme_override_styles/disabled = ExtResource("7_ir23l")
+theme_override_styles/focus = ExtResource("7_ir23l")
+action_mode = 0
+text = "OPTIONS"
+icon_alignment = 1
+script = ExtResource("8_qjtdw")
+
+[node name="Main Menu" type="Button" parent="." unique_id=168970331]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = 60.0
+offset_right = 576.0
+offset_bottom = 114.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_wpsht")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("7_ir23l")
+theme_override_styles/pressed = ExtResource("7_ir23l")
+theme_override_styles/hover = ExtResource("7_ir23l")
+theme_override_styles/disabled = ExtResource("7_ir23l")
+theme_override_styles/focus = ExtResource("7_ir23l")
+action_mode = 0
+text = "MAIN MENU"
+icon_alignment = 1
+script = ExtResource("8_qjtdw")
+
+[node name="Settings" parent="." unique_id=1792637969 instance=ExtResource("9_smf7g")]
+layout_mode = 1
+
+[connection signal="pressed" from="Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="Main Menu" to="." method="_on_main_menu_pressed"]

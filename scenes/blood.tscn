@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bsrvhxsfoqnbu"]
+
+[ext_resource type="Material" uid="uid://bpkh0hbvp61u7" path="res://materials/explosion.tres" id="1_uli77"]
+[ext_resource type="Script" uid="uid://dwsm2dwqpvlx6" path="res://blood.gd" id="2_2klaf"]
+[ext_resource type="AudioStream" uid="uid://dw8q64uv2uiwl" path="res://audio/sfx/blood/ragecore29-htf-flesh-impact-1-480118.mp3" id="4_8qiea"]
+
+[sub_resource type="Curve" id="Curve_rlbrl"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_dx2mk"]
+curve = SubResource("Curve_rlbrl")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_3k4dg"]
+direction = Vector3(2, 0, 0)
+spread = 180.0
+initial_velocity_min = -2.0
+initial_velocity_max = 10.0
+gravity = Vector3(0, -4, 0)
+scale_min = 0.099999994
+scale_max = 0.79999995
+scale_curve = SubResource("CurveTexture_dx2mk")
+
+[sub_resource type="SphereMesh" id="SphereMesh_31n72"]
+radial_segments = 8
+rings = 8
+
+[node name="Blood" type="GPUParticles3D" unique_id=1922668173]
+process_mode = 1
+material_override = ExtResource("1_uli77")
+emitting = false
+amount = 512
+lifetime = 1.5
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_3k4dg")
+draw_pass_1 = SubResource("SphereMesh_31n72")
+script = ExtResource("2_2klaf")
+
+[node name="Blood" type="AudioStreamPlayer3D" parent="." unique_id=2083248779]
+stream = ExtResource("4_8qiea")
+volume_db = -10.0

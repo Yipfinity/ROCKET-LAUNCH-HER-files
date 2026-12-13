@@ -1,0 +1,603 @@
+[gd_scene format=3 uid="uid://ua46f3nk1glo"]
+
+[ext_resource type="Script" uid="uid://cohicdeihrxfk" path="res://scripts/rect_box.gd" id="1_uhhto"]
+[ext_resource type="FontFile" uid="uid://cksa1eclunb7l" path="res://Abaddon Bold.ttf" id="2_1g033"]
+[ext_resource type="Script" uid="uid://biosjm2q1y0ms" path="res://scripts/textbox.gd" id="3_01roj"]
+[ext_resource type="Script" uid="uid://rssfkao6tmjt" path="res://scripts/slider.gd" id="4_wqwn7"]
+[ext_resource type="Texture2D" uid="uid://5xn5m7g5nr58" path="res://sprites/button_1.png" id="5_oe2nd"]
+[ext_resource type="Texture2D" uid="uid://jrx284l3b81p" path="res://sprites/button_2.png" id="6_7kvyq"]
+[ext_resource type="Texture2D" uid="uid://bcsfvso4o1nml" path="res://sprites/button_3.png" id="7_ql1j0"]
+[ext_resource type="FontFile" uid="uid://ohl6du26a3dw" path="res://Abaddon Light.ttf" id="8_6dbjw"]
+[ext_resource type="Script" uid="uid://8oe1njunbof6" path="res://scripts/bool.gd" id="9_g5y2q"]
+[ext_resource type="StyleBox" uid="uid://diojvjdrn73ri" path="res://empty.tres" id="10_k00b3"]
+[ext_resource type="Script" uid="uid://dj2hf01538nw0" path="res://scripts/settings_back.gd" id="11_aisiw"]
+
+[node name="Settings" type="Control" unique_id=1792637969]
+visible = false
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BG" type="ColorRect" parent="." unique_id=807360283]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -275.0
+offset_right = 500.0
+offset_bottom = 275.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.25626594, 0.36326936, 0.5586064, 1)
+script = ExtResource("1_uhhto")
+
+[node name="Label1" type="Label" parent="." unique_id=1301482946]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -513.5
+offset_top = -270.0
+offset_right = 513.50006
+offset_bottom = -198.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_1g033")
+theme_override_font_sizes/font_size = 64
+text = "OPTIONS"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_01roj")
+
+[node name="Label2" type="Label" parent="." unique_id=841763666]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -820.0
+offset_top = -200.0
+offset_right = 207.0
+offset_bottom = -128.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_1g033")
+theme_override_font_sizes/font_size = 64
+text = "AUDIO"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_01roj")
+
+[node name="Label3" type="Label" parent="." unique_id=1065419738]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -200.0
+offset_right = 807.0
+offset_bottom = -128.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_1g033")
+theme_override_font_sizes/font_size = 64
+text = "VISUAL"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_01roj")
+
+[node name="MusicSlider" type="Control" parent="." unique_id=1174034910]
+anchors_preset = 0
+offset_left = -440.0
+offset_top = -75.0
+offset_right = -400.0
+offset_bottom = -35.0
+script = ExtResource("4_wqwn7")
+
+[node name="BG" type="ColorRect" parent="MusicSlider" unique_id=719307062]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Slider" type="ColorRect" parent="MusicSlider" unique_id=1072310649]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 296.0
+offset_bottom = 36.0
+color = Color(0, 0.2509804, 1, 1)
+
+[node name="Button" type="TextureButton" parent="MusicSlider" unique_id=782584539]
+layout_mode = 0
+offset_top = -20.0
+offset_right = 64.0
+offset_bottom = 44.0
+scale = Vector2(1.25, 1.25)
+action_mode = 0
+keep_pressed_outside = true
+texture_normal = ExtResource("5_oe2nd")
+texture_pressed = ExtResource("6_7kvyq")
+texture_hover = ExtResource("7_ql1j0")
+
+[node name="Label" type="Label" parent="MusicSlider" unique_id=344017266]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -33.0
+offset_right = 300.0
+offset_bottom = 39.0
+grow_vertical = 2
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "poop"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc" type="Label" parent="MusicSlider" unique_id=2013507065]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -365.0
+offset_top = -55.0
+offset_right = 662.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "MUSIC VOLUME"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_01roj")
+
+[node name="AmbiSlider" type="Control" parent="." unique_id=299103259]
+anchors_preset = 0
+offset_left = -440.0
+offset_top = 5.0
+offset_right = -400.0
+offset_bottom = 45.0
+script = ExtResource("4_wqwn7")
+
+[node name="BG" type="ColorRect" parent="AmbiSlider" unique_id=1739254457]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Slider" type="ColorRect" parent="AmbiSlider" unique_id=209080123]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 296.0
+offset_bottom = 36.0
+color = Color(0, 0.2509804, 1, 1)
+
+[node name="Button" type="TextureButton" parent="AmbiSlider" unique_id=1277030726]
+layout_mode = 0
+offset_top = -20.0
+offset_right = 64.0
+offset_bottom = 44.0
+scale = Vector2(1.25, 1.25)
+action_mode = 0
+keep_pressed_outside = true
+texture_normal = ExtResource("5_oe2nd")
+texture_pressed = ExtResource("6_7kvyq")
+texture_hover = ExtResource("7_ql1j0")
+
+[node name="Label" type="Label" parent="AmbiSlider" unique_id=530885231]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -33.0
+offset_right = 300.0
+offset_bottom = 39.0
+grow_vertical = 2
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "poop"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc" type="Label" parent="AmbiSlider" unique_id=1328284081]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -365.0
+offset_top = -50.0
+offset_right = 662.0
+offset_bottom = 22.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "AMBIENCE VOLUME"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_01roj")
+
+[node name="SfxSlider" type="Control" parent="." unique_id=1372745481]
+anchors_preset = 0
+offset_left = -440.0
+offset_top = 85.0
+offset_right = -400.0
+offset_bottom = 125.0
+script = ExtResource("4_wqwn7")
+
+[node name="BG" type="ColorRect" parent="SfxSlider" unique_id=280549907]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Slider" type="ColorRect" parent="SfxSlider" unique_id=2039039613]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 296.0
+offset_bottom = 36.0
+color = Color(0, 0.2509804, 1, 1)
+
+[node name="Button" type="TextureButton" parent="SfxSlider" unique_id=1082253982]
+layout_mode = 0
+offset_top = -20.0
+offset_right = 64.0
+offset_bottom = 44.0
+scale = Vector2(1.25, 1.25)
+action_mode = 0
+keep_pressed_outside = true
+texture_normal = ExtResource("5_oe2nd")
+texture_pressed = ExtResource("6_7kvyq")
+texture_hover = ExtResource("7_ql1j0")
+
+[node name="Label" type="Label" parent="SfxSlider" unique_id=786243466]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -33.0
+offset_right = 300.0
+offset_bottom = 39.0
+grow_vertical = 2
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "poop"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc" type="Label" parent="SfxSlider" unique_id=1572471893]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -365.0
+offset_top = -50.0
+offset_right = 662.0
+offset_bottom = 22.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "SFX VOLUME"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_01roj")
+
+[node name="FovSlider" type="Control" parent="." unique_id=301219687]
+anchors_preset = 0
+offset_left = 140.0
+offset_top = -75.0
+offset_right = 180.0
+offset_bottom = -35.0
+script = ExtResource("4_wqwn7")
+
+[node name="BG" type="ColorRect" parent="FovSlider" unique_id=1080175164]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Slider" type="ColorRect" parent="FovSlider" unique_id=221513892]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 296.0
+offset_bottom = 36.0
+color = Color(0, 0.2509804, 1, 1)
+
+[node name="Button" type="TextureButton" parent="FovSlider" unique_id=1664925373]
+layout_mode = 0
+offset_top = -20.0
+offset_right = 64.0
+offset_bottom = 44.0
+scale = Vector2(1.25, 1.25)
+action_mode = 0
+keep_pressed_outside = true
+texture_normal = ExtResource("5_oe2nd")
+texture_pressed = ExtResource("6_7kvyq")
+texture_hover = ExtResource("7_ql1j0")
+
+[node name="Label" type="Label" parent="FovSlider" unique_id=465302256]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -33.0
+offset_right = 300.0
+offset_bottom = 39.0
+grow_vertical = 2
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "poop"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc" type="Label" parent="FovSlider" unique_id=36834697]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -365.0
+offset_top = -50.0
+offset_right = 662.0
+offset_bottom = 22.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "CAMERA FOV"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_01roj")
+
+[node name="SensSlider" type="Control" parent="." unique_id=1117407687]
+anchors_preset = 0
+offset_left = 140.0
+offset_top = 5.0
+offset_right = 180.0
+offset_bottom = 45.0
+script = ExtResource("4_wqwn7")
+
+[node name="BG" type="ColorRect" parent="SensSlider" unique_id=165236755]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Slider" type="ColorRect" parent="SensSlider" unique_id=160425222]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 296.0
+offset_bottom = 36.0
+color = Color(0, 0.2509804, 1, 1)
+
+[node name="Button" type="TextureButton" parent="SensSlider" unique_id=429304991]
+layout_mode = 0
+offset_top = -20.0
+offset_right = 64.0
+offset_bottom = 44.0
+scale = Vector2(1.25, 1.25)
+action_mode = 0
+keep_pressed_outside = true
+texture_normal = ExtResource("5_oe2nd")
+texture_pressed = ExtResource("6_7kvyq")
+texture_hover = ExtResource("7_ql1j0")
+
+[node name="Label" type="Label" parent="SensSlider" unique_id=611972392]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -33.0
+offset_right = 300.0
+offset_bottom = 39.0
+grow_vertical = 2
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "poop"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc" type="Label" parent="SensSlider" unique_id=1119547386]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -365.0
+offset_top = -50.0
+offset_right = 662.0
+offset_bottom = 22.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "CAMERA SENSITIVITY"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_01roj")
+
+[node name="Fullscreen" type="Control" parent="." unique_id=1015586998]
+anchors_preset = 0
+offset_left = 140.0
+offset_top = 85.0
+offset_right = 180.0
+offset_bottom = 125.0
+script = ExtResource("9_g5y2q")
+
+[node name="BG" type="ColorRect" parent="Fullscreen" unique_id=1525738821]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Box" type="ColorRect" parent="Fullscreen" unique_id=642156700]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 36.0
+offset_bottom = 36.0
+color = Color(0, 0.12941177, 0.52156866, 1)
+
+[node name="desc" type="Label" parent="Fullscreen" unique_id=199861139]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -376.0
+offset_top = -12.0
+offset_right = 651.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "FULLSCREEN"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_01roj")
+
+[node name="Button" type="TextureButton" parent="Fullscreen" unique_id=1841142051]
+layout_mode = 0
+offset_right = 64.0
+offset_bottom = 64.0
+scale = Vector2(0.625, 0.625)
+action_mode = 0
+keep_pressed_outside = true
+
+[node name="ShowWeapon" type="Control" parent="." unique_id=97418087]
+anchors_preset = 0
+offset_left = 140.0
+offset_top = 165.0
+offset_right = 180.0
+offset_bottom = 205.0
+script = ExtResource("9_g5y2q")
+
+[node name="BG" type="ColorRect" parent="ShowWeapon" unique_id=584448569]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Box" type="ColorRect" parent="ShowWeapon" unique_id=1379005827]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 36.0
+offset_bottom = 36.0
+color = Color(0, 0.12941177, 0.52156866, 1)
+
+[node name="desc" type="Label" parent="ShowWeapon" unique_id=253260453]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -376.0
+offset_top = -12.0
+offset_right = 651.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 32
+text = "SHOW WEAPON"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_01roj")
+
+[node name="Button" type="TextureButton" parent="ShowWeapon" unique_id=663577287]
+layout_mode = 0
+offset_right = 64.0
+offset_bottom = 64.0
+scale = Vector2(0.625, 0.625)
+action_mode = 0
+keep_pressed_outside = true
+
+[node name="Back" type="Button" parent="." unique_id=707814320]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -486.0
+offset_top = 226.0
+offset_right = 666.0
+offset_bottom = 280.0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("8_6dbjw")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("10_k00b3")
+theme_override_styles/pressed = ExtResource("10_k00b3")
+theme_override_styles/hover = ExtResource("10_k00b3")
+theme_override_styles/disabled = ExtResource("10_k00b3")
+theme_override_styles/focus = ExtResource("10_k00b3")
+action_mode = 0
+text = "BACK"
+alignment = 0
+icon_alignment = 1
+script = ExtResource("11_aisiw")
+
+[connection signal="button_down" from="MusicSlider/Button" to="MusicSlider" method="_on_button_button_down"]
+[connection signal="button_up" from="MusicSlider/Button" to="MusicSlider" method="_on_button_button_up"]
+[connection signal="button_down" from="AmbiSlider/Button" to="AmbiSlider" method="_on_button_button_down"]
+[connection signal="button_up" from="AmbiSlider/Button" to="AmbiSlider" method="_on_button_button_up"]
+[connection signal="button_down" from="SfxSlider/Button" to="SfxSlider" method="_on_button_button_down"]
+[connection signal="button_up" from="SfxSlider/Button" to="SfxSlider" method="_on_button_button_up"]
+[connection signal="button_down" from="FovSlider/Button" to="FovSlider" method="_on_button_button_down"]
+[connection signal="button_up" from="FovSlider/Button" to="FovSlider" method="_on_button_button_up"]
+[connection signal="button_down" from="SensSlider/Button" to="SensSlider" method="_on_button_button_down"]
+[connection signal="button_up" from="SensSlider/Button" to="SensSlider" method="_on_button_button_up"]
+[connection signal="pressed" from="Fullscreen/Button" to="Fullscreen" method="_on_button_pressed"]
+[connection signal="pressed" from="ShowWeapon/Button" to="ShowWeapon" method="_on_button_pressed"]
+[connection signal="pressed" from="Back" to="Back" method="_on_pressed"]

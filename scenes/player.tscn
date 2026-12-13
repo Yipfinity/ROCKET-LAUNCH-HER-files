@@ -1,0 +1,414 @@
+[gd_scene format=3 uid="uid://bhlkpuveue3oi"]
+
+[ext_resource type="Script" uid="uid://crxkk7tc3k5e2" path="res://scripts/camera_rotation.gd" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://dimgfcibovbk8" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="Script" uid="uid://bcegqci6uv0qt" path="res://scripts/time_left.gd" id="3_dqkch"]
+[ext_resource type="Script" uid="uid://cywptsy64r0op" path="res://scripts/camera.gd" id="3_jej6c"]
+[ext_resource type="Texture2D" uid="uid://ctqdawngpqpu5" path="res://sprites/crosshair_place2.png" id="3_qhqgy"]
+[ext_resource type="FontFile" uid="uid://cksa1eclunb7l" path="res://Abaddon Bold.ttf" id="3_tuyoq"]
+[ext_resource type="Texture2D" uid="uid://bniyo63uerujt" path="res://sprites/rocket_1.png" id="4_oprun"]
+[ext_resource type="Script" uid="uid://q5nkhem8s1es" path="res://scripts/enemies_left.gd" id="4_qlg0r"]
+[ext_resource type="Texture2D" uid="uid://brl1vjyx0ltn7" path="res://sprites/jane_expression1.png" id="7_fjrip"]
+[ext_resource type="AudioStream" uid="uid://fgb8irmnxrne" path="res://audio/clock/clocktick.wav" id="7_fulsm"]
+[ext_resource type="AudioStream" uid="uid://de5qenuv4lshg" path="res://audio/clock/clockewnd.wav" id="8_4r5pv"]
+[ext_resource type="Script" uid="uid://bctqohpfyve5y" path="res://scripts/portrait.gd" id="8_smehm"]
+[ext_resource type="AudioStream" uid="uid://bcgjve1r8g7x1" path="res://audio/dmg/dmg(1).mp3" id="9_y4r1p"]
+[ext_resource type="AudioStream" uid="uid://b6crc6wayft2n" path="res://audio/dmg/kill(1).mp3" id="10_d2wvv"]
+[ext_resource type="Script" uid="uid://biosjm2q1y0ms" path="res://scripts/textbox.gd" id="10_f1ej7"]
+[ext_resource type="AudioStream" uid="uid://h7cnhx0jwc40" path="res://audio/sfx/water/water_in1.mp3" id="11_3v2ag"]
+[ext_resource type="AudioStream" uid="uid://bhglca51m07kd" path="res://audio/sfx/water/water_out.mp3" id="12_jej6c"]
+[ext_resource type="AudioStream" uid="uid://c1pq6npxt5bv5" path="res://audio/rocketfire.wav" id="16_a8ls1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qhqgy"]
+size = Vector3(0.6, 1.5, 0.6)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_31n72"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dqkch"]
+size = Vector3(0.5, 1.4, 0.5)
+
+[sub_resource type="SeparationRayShape3D" id="SeparationRayShape3D_31n72"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8ls1"]
+atlas = ExtResource("4_oprun")
+region = Rect2(118, 0, 118, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qfm1y"]
+atlas = ExtResource("4_oprun")
+region = Rect2(236, 0, 118, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fulsm"]
+atlas = ExtResource("4_oprun")
+region = Rect2(354, 0, 118, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4r5pv"]
+atlas = ExtResource("4_oprun")
+region = Rect2(472, 0, 118, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_60mlk"]
+atlas = ExtResource("4_oprun")
+region = Rect2(590, 0, 118, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4ail"]
+atlas = ExtResource("4_oprun")
+region = Rect2(708, 0, 118, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a38lo"]
+atlas = ExtResource("4_oprun")
+region = Rect2(0, 0, 118, 189)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_31n72"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8ls1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qfm1y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fulsm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4r5pv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_60mlk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i4ail")
+}],
+"loop": 0,
+"name": &"VUREN MAAR",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a38lo")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_qhqgy"]
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+direction = Vector3(0, -1, 0)
+spread = 0.0
+initial_velocity_min = 8.0
+initial_velocity_max = 9.0
+gravity = Vector3(0, -200, 0)
+use_scale_3d = true
+scale_3d_min = Vector3(0.05, 1, 0.05)
+scale_3d_max = Vector3(0.15, 2, 0.15)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_tuyoq"]
+radial_segments = 8
+rings = 1
+
+[node name="Player" type="CharacterBody3D" unique_id=287552725]
+process_mode = 1
+collision_layer = 256
+script = ExtResource("1_g2els")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=583285913]
+shape = SubResource("BoxShape3D_qhqgy")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1468920544]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
+cast_shadow = 3
+mesh = SubResource("CapsuleMesh_31n72")
+
+[node name="Hurtbox" type="Area3D" parent="." unique_id=418515242]
+collision_layer = 272
+collision_mask = 32
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox" unique_id=1403822673]
+shape = SubResource("BoxShape3D_dqkch")
+debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="." unique_id=1799184883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.628, 0)
+collision_mask = 0
+shape = SubResource("SeparationRayShape3D_31n72")
+spring_length = 0.0
+script = ExtResource("1_3vyb7")
+
+[node name="Camera3D" type="Camera3D" parent="SpringArm3D" unique_id=1465491632]
+fov = 90.0
+script = ExtResource("3_jej6c")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="SpringArm3D/Camera3D" unique_id=570884846]
+transform = Transform3D(0.050495982, 0, 0, 0, 0.050495982, 0, 0, 0, 1, 0, -0.06147635, -0.08)
+double_sided = false
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_31n72")
+animation = &"VUREN MAAR"
+autoplay = "idle"
+
+[node name="UI" type="Control" parent="SpringArm3D/Camera3D" unique_id=1186116019]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -570.0
+offset_top = -325.0
+offset_right = 570.0
+offset_bottom = 325.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+mouse_behavior_recursive = 1
+
+[node name="Time_left" type="Label" parent="SpringArm3D/Camera3D/UI" unique_id=234004333]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 461.0
+offset_top = 1.0
+offset_right = 679.0
+offset_bottom = 88.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_tuyoq")
+theme_override_font_sizes/font_size = 64
+text = "0:35.23"
+horizontal_alignment = 1
+script = ExtResource("3_dqkch")
+
+[node name="Ticking" type="AudioStreamPlayer" parent="SpringArm3D/Camera3D/UI/Time_left" unique_id=1479921144]
+stream = ExtResource("7_fulsm")
+
+[node name="Bell" type="AudioStreamPlayer" parent="SpringArm3D/Camera3D/UI/Time_left" unique_id=229442950]
+stream = ExtResource("8_4r5pv")
+
+[node name="Enemies_left" type="Label" parent="SpringArm3D/Camera3D/UI" unique_id=1096358590]
+layout_mode = 1
+offset_left = 461.0
+offset_top = 30.0
+offset_right = 679.0
+offset_bottom = 212.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 30)
+theme_override_colors/font_color = Color(1, 0.25882354, 0.22352941, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_tuyoq")
+theme_override_font_sizes/font_size = 128
+text = "4"
+horizontal_alignment = 1
+script = ExtResource("4_qlg0r")
+
+[node name="Crosshair" type="TextureRect" parent="SpringArm3D/Camera3D/UI" unique_id=866947088]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_qhqgy")
+
+[node name="PortraitBG1" type="ColorRect" parent="SpringArm3D/Camera3D/UI" unique_id=134416954]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -34.0
+offset_top = -74.0
+offset_right = 34.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0, 0, 0, 1)
+
+[node name="PortraitBG2" type="ColorRect" parent="SpringArm3D/Camera3D/UI" unique_id=1930845813]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -32.0
+offset_top = -72.0
+offset_right = 32.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.5467325, 0.58763343, 0.73059857, 1)
+
+[node name="Portrait" type="TextureRect" parent="SpringArm3D/Camera3D/UI" unique_id=675883383]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -32.0
+offset_top = -72.0
+offset_right = 32.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+texture = ExtResource("7_fjrip")
+script = ExtResource("8_smehm")
+
+[node name="Warning" type="Label" parent="SpringArm3D/Camera3D/UI/Portrait" unique_id=1692527998]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -79.0
+offset_top = -50.0
+offset_right = 139.0
+offset_bottom = -14.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_tuyoq")
+theme_override_font_sizes/font_size = 32
+text = "TAKE A BREATH"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("10_f1ej7")
+
+[node name="PortraitFade" type="ColorRect" parent="SpringArm3D/Camera3D/UI" unique_id=200250709]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.98800004
+anchor_right = 0.5
+anchor_bottom = 0.98800004
+offset_left = -32.0
+offset_top = -64.20001
+offset_right = 32.0
+offset_bottom = -0.2000122
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.60784316)
+
+[node name="Underwater" type="ColorRect" parent="SpringArm3D/Camera3D/UI" unique_id=467116039]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1566.0
+offset_top = -983.0
+offset_right = 1566.0
+offset_bottom = 983.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+mouse_behavior_recursive = 1
+color = Color(1, 1, 1, 0)
+
+[node name="ReloadBG" type="ColorRect" parent="SpringArm3D/Camera3D/UI" unique_id=557232962]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -14.0
+offset_top = 16.0
+offset_right = 14.0
+offset_bottom = 22.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Reload" type="ColorRect" parent="SpringArm3D/Camera3D/UI" unique_id=1552911658]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.48900002
+anchor_top = 0.52900004
+anchor_right = 0.48900002
+anchor_bottom = 0.52900004
+offset_left = 0.539978
+offset_top = -0.8500366
+offset_right = 24.539978
+offset_bottom = 1.1499634
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 1, 1)
+
+[node name="Spawn" type="ColorRect" parent="SpringArm3D/Camera3D/UI" unique_id=874912719]
+z_index = 3
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1412.0
+offset_top = -857.0
+offset_right = 1412.0
+offset_bottom = 857.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+mouse_behavior_recursive = 1
+
+[node name="RayCast3D" type="RayCast3D" parent="SpringArm3D" unique_id=2130788394]
+target_position = Vector3(0, 0, -9999)
+collision_mask = 613
+hit_from_inside = true
+collide_with_areas = true
+debug_shape_custom_color = Color(1, 0, 0, 1)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=743765636]
+light_energy = 2.0
+light_size = 3.0
+omni_range = 40.0
+omni_attenuation = 0.4
+
+[node name="Rain" type="Node3D" parent="." unique_id=1170325794]
+transform = Transform3D(14, 0, 0, 0, 3, 0, 0, 0, 4, 0, 2, 7.3171206)
+
+[node name="Emitter1" type="GPUParticles3D" parent="Rain" unique_id=1197379312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 2, 0, 3.07, -2)
+transparency = 0.8
+cast_shadow = 0
+amount = 512
+lifetime = 0.5
+fixed_fps = 20
+fract_delta = false
+collision_base_size = 0.0
+process_material = SubResource("ParticleProcessMaterial_qhqgy")
+draw_pass_1 = SubResource("CylinderMesh_tuyoq")
+
+[node name="dmg" type="AudioStreamPlayer" parent="." unique_id=2067790109]
+stream = ExtResource("9_y4r1p")
+volume_db = 6.0
+
+[node name="kill" type="AudioStreamPlayer" parent="." unique_id=1167787483]
+stream = ExtResource("10_d2wvv")
+volume_db = 7.0
+
+[node name="water_in" type="AudioStreamPlayer" parent="." unique_id=1357450931]
+stream = ExtResource("11_3v2ag")
+pitch_scale = 0.9
+
+[node name="water_out" type="AudioStreamPlayer" parent="." unique_id=266694676]
+stream = ExtResource("12_jej6c")
+
+[node name="Fire" type="AudioStreamPlayer" parent="." unique_id=880138333]
+stream = ExtResource("16_a8ls1")
+max_polyphony = 3
+
+[connection signal="animation_finished" from="SpringArm3D/Camera3D/AnimatedSprite3D" to="SpringArm3D" method="_on_animated_sprite_3d_animation_finished"]
